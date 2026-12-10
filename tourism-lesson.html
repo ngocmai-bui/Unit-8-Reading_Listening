@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel and Tourism Lesson</title>
+<meta name="claude:search" content="An interactive IELTS Bands 4–5 classroom lesson on travel and polar tourism, with vocabulary cards that show IPA, English definitions, Vietnamese meanings and tap-to-hear pronunciation. Students do matching, gap-fill, answer-checker and error-correction exercises for reading, vocabulary and listening, with a running score. Styled like an expedition voyage over icy blue water, with a route of lesson stages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Source+Sans+3:wght@400;600;700&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a friendly, clear classroom handout for shy teens: calm, confident and easy to read
+   IDEA: an expedition voyage. Each lesson stage is a port of call on the route
+   PICTURE: a polar sea scene with an iceberg and an expedition ship below the title
+   COLOUR and TYPE: deep glacier blue fields, white ice and one expedition-jacket red accent. Archivo for headings, Source Sans 3 for text, Noto Sans for IPA
+   LAYOUT: hero band, then the route as navigation, then one band per stage with cards and exercises */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1820);--ink:light-dark(#0f2530,#e6f0f3);--muted:light-dark(#4a6470,#9fb6bf);--sea:light-dark(#0b4f6c,#0c3445);--deep:light-dark(#073a50,#071f2a);--card:light-dark(#ffffff,#10242d);--alt:light-dark(#f2f8fa,#0d1e26);--line:light-dark(#d3e2e8,#24414d);--red:light-dark(#d33f1c,#ff7d5c);--ok:light-dark(#127a3f,#5fe08f);--okbg:light-dark(#e6f6ec,#11301f);--bad:light-dark(#b42318,#ff8f85);--badbg:light-dark(#fdecea,#3a1714);--hl:light-dark(#fff3cf,#3a3012)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}.alt{background:var(--alt)}
+.ipa{font-family:"Noto Sans","Lucida Sans Unicode","Arial Unicode MS",sans-serif}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:80px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sea);color:#fff;padding-bottom:0;position:relative}
+.hero .kick{font-weight:600;opacity:.85;margin:0 0 10px;font-size:16px}
+.hero h1{font-size:clamp(34px,5.4vw,56px);font-weight:800;max-width:15ch}
+.hero .sub{max-width:62ch;margin:14px 0 0;font-size:17px;opacity:.92}
+.scene{display:block;width:calc(100% + 2*max(5vw,16px));margin-inline:calc(-1*max(5vw,16px));height:clamp(150px,22vw,250px);margin-top:18px}
+.route{background:var(--deep);color:#fff;padding:18px max(5vw,16px) 22px}
+.route ol{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;counter-reset:s}
+.route li a{display:block;color:#fff;text-decoration:none;border-top:3px solid rgba(255,255,255,.35);padding:8px 2px 0;font-size:15px;line-height:1.25}
+.route li a:hover{border-color:var(--red)}
+.route b{display:block;font-family:Archivo,sans-serif;font-size:15px}.route small{opacity:.75;font-size:13px}
+@media(max-width:900px){.route ol{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.route ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="band hero">
+ <div class="wrap">
+  <p class="kick">Complete IELTS Bands 4–5 · Travel and tourism · 90-minute lesson</p>
+  <h1>Here today, gone tomorrow</h1>
+  <p class="sub">Polar tourism. Today we practise reading (summary completion and matching features), the words <em>tourism</em> and <em>tourist</em>, and listening (sentence and table completion). Tap any speaker button to hear a word or an example.</p>
+ </div>
+ <svg class="scene" viewBox="0 0 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+   <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b4f6c" stop-opacity="0"/><stop offset="1" stop-color="#5fa8c4" stop-opacity=".45"/></linearGradient>
+   <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#bfe0ec"/></linearGradient>
+   <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d6585"/><stop offset="1" stop-color="#073a50"/></linearGradient>
+  </defs>
+  <rect width="1200" height="250" fill="url(#sky)"/>
+  <path d="M0 170 L120 110 L190 140 L300 70 L400 135 L470 105 L560 160 L0 160Z" fill="#d9eef6" opacity=".55"/>
+  <path d="M640 165 L760 95 L830 125 L930 60 L1040 120 L1110 95 L1200 140 L1200 165Z" fill="#d9eef6" opacity=".55"/>
+  <rect y="160" width="1200" height="90" fill="url(#water)"/>
+  <g>
+   <path d="M90 165 L150 95 L205 120 L250 82 L320 165Z" fill="url(#ice)"/>
+   <path d="M250 82 L320 165 L262 165 L240 120Z" fill="#9ccbdc"/>
+   <path d="M95 168 L318 168 L290 196 L125 196Z" fill="#7fbcd2" opacity=".6"/>
+  </g>
+  <g transform="translate(690 112)">
+   <path d="M0 50 L300 50 L280 84 L22 84Z" fill="#132a35"/>
+   <rect x="16" y="58" width="270" height="7" fill="#d33f1c"/>
+   <rect x="70" y="22" width="170" height="28" fill="#f4fafc"/>
+   <rect x="110" y="2" width="96" height="20" fill="#ffffff"/>
+   <rect x="150" y="-14" width="14" height="16" fill="#d33f1c"/>
+   <g fill="#0b4f6c"><rect x="82" y="31" width="12" height="8"/><rect x="102" y="31" width="12" height="8"/><rect x="122" y="31" width="12" height="8"/><rect x="142" y="31" width="12" height="8"/><rect x="162" y="31" width="12" height="8"/><rect x="182" y="31" width="12" height="8"/><rect x="202" y="31" width="12" height="8"/><rect x="222" y="31" width="12" height="8"/></g>
+   <path d="M-10 92 L320 92" stroke="#ffffff" stroke-opacity=".25" stroke-width="3"/>
+  </g>
+  <path d="M0 210 Q150 200 300 212 T600 208 T900 214 T1200 206" stroke="#ffffff" stroke-opacity=".18" stroke-width="3" fill="none"/>
+ </svg>
+</header>
+
+<nav class="route" aria-label="Lesson route">
+ <ol>
+  <li><a href="#warm-up"><b>1 Warm-up</b><small>7 min</small></a></li>
+  <li><a href="#pre-reading"><b>2 Pre-reading words</b><small>12 min</small></a></li>
+  <li><a href="#reading-skills"><b>3 Reading skills</b><small>8 min</small></a></li>
+  <li><a href="#reading-tasks"><b>4 Reading tasks</b><small>18 min</small></a></li>
+  <li><a href="#post-reading"><b>5 Post-reading</b><small>10 min</small></a></li>
+  <li><a href="#tourism-tourist"><b>6 Tourism or tourist?</b><small>10 min</small></a></li>
+  <li><a href="#listening"><b>7 Listening</b><small>20 min</small></a></li>
+  <li><a href="#wrap-up"><b>8 Wrap-up</b><small>5 min</small></a></li>
+ </ol>
+</nav>
+
+<style>
+.bar{position:relative;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.bar label{font-size:15px;color:var(--muted);display:flex;gap:6px;align-items:center}
+.bar select{min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:4px 8px;font-size:16px}
+.score{margin-left:auto;font-family:Archivo,sans-serif;font-size:17px;background:var(--sea);color:#fff;border-radius:999px;padding:6px 16px;white-space:nowrap}
+@media(min-width:901px){.bar{position:sticky;top:0}}
+</style>
+<style>
+.who input{min-height:40px;border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--bg);font-size:16px;width:190px}
+.send{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px;padding:14px 18px;border-radius:14px;background:var(--sea);color:#fff}
+.send .btn{background:#fff;color:#0b4f6c;border-color:#fff}
+.send-st{font-weight:600}.send-st .btn{margin-left:6px}
+.wbox{margin-top:14px}.wbox label{font-weight:700;display:block;margin-bottom:6px}
+.wbox textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);font-size:16px}
+.hlp{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:16px 0;overflow:hidden}
+.hlp>h4{margin:0;padding:12px 16px 0;font-family:Archivo,sans-serif;font-size:19px}
+.hl-bar{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);align-items:center}
+.hl-bar button{min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:4px 9px;font-weight:600;font-size:14px}
+.hl-bar button[aria-pressed=true]{outline:3px solid var(--red);outline-offset:1px}
+.hl-bar .pen{width:42px}.pen.y{background:#ffe066!important}.pen.g{background:#9be7b0!important}.pen.p{background:#ffb3c7!important}
+.hl-text{padding:16px 20px;font-size:var(--fs,17px);line-height:1.75;max-height:75vh;overflow:auto}
+.hl-text p{margin:0 0 12px}.hl-empty{color:var(--muted)}
+.hl-text .md-h{font-family:Archivo,sans-serif;font-weight:700;font-size:1.05em;margin:14px 0 6px}.hl-text .md-li{margin:0 0 6px;padding-left:14px}
+.hl-text table{border-collapse:collapse;width:100%;margin:6px 0 12px;font-size:.92em}.hl-text td{border:1px solid var(--line);padding:6px 8px;vertical-align:top}.hl-text tr:first-child td{font-weight:700;background:var(--alt)}
+.imp[hidden]{display:none}.imp{display:inline-flex;align-items:center;min-height:40px;border:1px solid var(--red);color:var(--red);border-radius:8px;padding:4px 12px;font-weight:700;font-size:14px;cursor:pointer;background:var(--card)}
+.hl-st{margin:0;padding:8px 16px 0;font-size:14px;color:var(--muted)}.hl-st:empty{display:none}
+.erasing mark{cursor:pointer}
+mark{color:inherit;background:none;border-radius:3px}
+mark.hl-y{background:#ffe066;color:#111}mark.hl-g{background:#9be7b0;color:#111}mark.hl-p{background:#ffb3c7;color:#111}
+mark.ev{border-bottom:3px solid var(--red);font-weight:700}
+mark.ev::before,mark.pa::before{content:attr(data-q);font-size:11px;color:#fff;border-radius:6px;padding:1px 5px;margin-right:3px;vertical-align:2px;font-weight:700}
+mark.ev::before{background:var(--red)}
+mark.pa{outline:2px dashed #2b8db3;outline-offset:1px}mark.pa::before{background:#2b8db3}
+.hl-edit{padding:12px 16px}.hl-edit textarea{width:100%;min-height:240px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);font-size:15px}
+.split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:16px}
+.split .hlp{margin:0 0 14px}
+@media(min-width:901px){.split>.left{position:sticky;top:72px;max-height:calc(100vh - 88px);overflow:auto;border-radius:14px}.split>.left .hl-text{max-height:none}.split>.right .hl-text{max-height:46vh}}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}}
+.sheet{font-family:Archivo,sans-serif;font-weight:700;font-size:15px;margin:6px 0 8px;color:var(--red)}
+.lockmsg{font-size:15px;font-weight:600;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:8px 12px;margin:10px 0 0}
+.done .lockmsg,.scriptwrap:not(.done) .scripts{display:none}
+.lt button.sel{background:var(--sea);color:#fff;border-color:var(--sea)}
+.lt button:disabled{cursor:default}
+.hl-bar button:disabled{opacity:.45;cursor:not-allowed}
+.tmode{background:var(--red);color:#fff;border-radius:999px;padding:4px 12px;font-weight:700;font-size:14px}
+.video{position:relative;aspect-ratio:16/9;max-width:760px;border-radius:14px;overflow:hidden;background:#000;margin:10px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
+<div class="bar"><div class="wrap">
+ <label class="who">Your name <input id="who" autocomplete="name" placeholder="Type your name"></label>
+ <label>Accent <select id="accent"><option value="en-GB">British (UK)</option><option value="en-US">American (US)</option></select></label>
+ <label>Speed <select id="speed"><option value="0.95">Normal</option><option value="0.7">Slow</option><option value="0.5">Very slow</option></select></label>
+ <span id="voiceInfo" style="font-size:14px;color:var(--muted)"></span>
+ <span class="tmode" id="tmode" hidden>Teacher mode</span>
+ <label class="imp" id="impWrap" hidden>Import texts (.txt)<input type="file" id="imp" accept=".txt,.md,text/plain" hidden></label><span id="impSt" style="font-size:14px;color:var(--muted)"></span>
+ <span class="score" id="score">Score 0 / 0</span>
+</div></div>
+
+<style>
+.stage{color:var(--red);font-weight:700;margin:0 0 6px;font-size:16px}
+section h2{font-size:clamp(30px,4vw,42px);margin-bottom:12px}
+section h3{font-size:22px;margin:28px 0 10px}
+.lead{max-width:70ch;margin:0 0 18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0}
+.tip{border-left:5px solid var(--red)}
+.tip h4{margin:0 0 6px;font-family:Archivo,sans-serif;font-size:18px}
+.tip ul{margin:6px 0 0;padding-left:20px}.tip li{margin:4px 0}
+details.tnote{border:1px dashed var(--line);border-radius:12px;padding:10px 16px;margin:14px 0;background:var(--bg)}
+details.tnote summary{cursor:pointer;font-weight:700;color:var(--muted);min-height:32px}
+.btn{min-height:44px;border-radius:10px;border:1px solid var(--sea);background:var(--sea);color:#fff;padding:8px 18px;font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.res{font-weight:700;margin-left:4px}
+.good{color:var(--ok)}.wrong{color:var(--bad)}
+.ex-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.ex-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ex-list li.ok{border-color:var(--ok);background:var(--okbg)}.ex-list li.no{border-color:var(--bad);background:var(--badbg)}
+.ex-list select,.ex-list input{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:6px 10px;font-size:16px;max-width:100%}
+.num{font-family:Archivo,sans-serif;font-weight:800;color:var(--sea);min-width:1.6em}
+:root[data-theme=dark] .num{color:#7cc4df}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .num{color:#7cc4df}}
+.fix{flex-basis:100%;font-size:15px;color:var(--muted)}
+.chip{display:inline-block;font-size:13px;font-weight:700;border-radius:999px;padding:2px 10px;background:var(--alt);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+details.reveal{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
+details.reveal summary{cursor:pointer;font-weight:600;min-height:30px}
+details.reveal p{margin:8px 0 0;color:var(--ok);font-weight:600}
+</style>
+
+<section class="band" id="warm-up"><div class="wrap">
+ <p class="stage">Stage 1 · Warm-up · 7 min</p>
+ <h2>Holidays around the world</h2>
+ <p class="lead">Look at the six photos on the first page of the unit in your Student's Book. Match each photo with a holiday activity. Then answer the questions in pairs.</p>
+ <details class="tnote"><summary>Teacher's note</summary>
+  <p>With books closed, give pairs one minute to think of six holiday activities (for example, <em>sightseeing</em>). Then open books and do the matching. Shy students: ask each student by name to give one answer and one reason, for example, <em>"Minh, which photo is skiing? How do you know?"</em></p>
+ </details>
+ <ul class="ex-list" id="ex-warm"></ul>
+ <div class="btns"><button class="btn" data-check="ex-warm">Check answers</button><button class="btn ghost" data-show="ex-warm">Show answers</button><span class="res" id="ex-warm-res"></span></div>
+
+ <h3>Speak in pairs</h3>
+ <div class="grid2">
+  <details class="reveal"><summary>Where do you think each photo was taken?</summary><p>1 Chamonix, France · 2 the Inca Trail, Peru · 3 Hong Kong · 4 Zambia · 5 Prague, Czech Republic · 6 the Arctic Ocean</p></details>
+  <details class="reveal"><summary>What do people enjoy about each of these holidays?</summary><p>Skiing and backpacking: exercise, fresh air, mountains, a sense of achievement. Shopping: lots of products, cheap prices. Safari: wildlife, scenery, a relaxing environment. Sightseeing: buildings, architecture, history. Arctic cruise: snow, ice, a very different environment, wildlife.</p></details>
+ </div>
+ <div class="box"><b>Useful language:</b> I'd most like to go on a safari because … · I'd rather go … than … · It looks exciting / relaxing / challenging. · I wouldn't enjoy … because …</div>
+ <div class="wbox"><label for="w-enjoy">Which holiday would you enjoy most? Why? (2–3 sentences)</label><textarea id="w-enjoy"></textarea></div>
+ <div class="send" data-part="warm-up"><button class="btn send-btn">Submit Part 1 to my teacher</button><span class="send-st"></span></div>
+</div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 16px}
+.tools input[type=search]{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:6px 12px;background:var(--card);font-size:16px;flex:1 1 220px;max-width:340px}
+.tog{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:6px 14px;font-weight:600}
+.tog[aria-pressed=true]{background:var(--sea);color:#fff;border-color:var(--sea)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px}
+.vc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.vc header{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.vc h4{font-family:Archivo,sans-serif;font-size:23px;margin:0;margin-right:auto}
+.vc .ipa{font-size:18px;color:var(--sea);margin:0}
+:root[data-theme=dark] .vc .ipa{color:#7cc4df}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .vc .ipa{color:#7cc4df}}
+.say{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--alt);display:inline-grid;place-items:center;padding:0;flex:none}
+.say:hover{border-color:var(--red)}.say svg{width:20px;height:20px;fill:currentColor}
+.say.slow{width:auto;border-radius:999px;padding:0 12px;font-size:13px;font-weight:700;gap:4px;display:inline-flex}
+.say.mini{width:32px;height:32px}.say.mini svg{width:15px;height:15px}
+.say.on{background:var(--red);color:#fff;border-color:var(--red)}
+.senses{margin:4px 0 0;padding-left:20px}.senses>li{margin:8px 0}
+.pos{font-size:13px;font-weight:700;color:var(--red);font-style:italic;margin-right:4px}
+.def{font-weight:600}
+.vn{display:block;color:var(--muted);margin-top:2px}
+.vn::before{content:"VN: ";font-weight:700}
+.exs{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:4px}
+.exs li{display:flex;gap:8px;align-items:flex-start;font-style:italic}
+.exs li span{padding-top:4px}
+.note{font-size:15px;background:var(--hl);border-radius:10px;padding:8px 12px;margin-top:6px}
+.qtag{font-size:12px;font-weight:700;color:#fff;background:var(--red);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.novn .vn{filter:blur(6px);cursor:pointer;user-select:none}.novn .vn.peek{filter:none}
+.nodef .def{filter:blur(6px);cursor:pointer;user-select:none}.nodef .def.peek{filter:none}
+</style>
+
+<section class="band alt" id="pre-reading"><div class="wrap">
+ <p class="stage">Stage 2 · Pre-reading vocabulary · 12 min</p>
+ <h2>Key words for the reading passage</h2>
+ <p class="lead">These words help you understand the passage about polar tourism and answer Questions 1–12. Words with a red tag connect directly to a question. Listen, repeat, then try the quick check.</p>
+ <details class="tnote"><summary>Teacher's note</summary>
+  <p>Turn on <b>Hide Vietnamese</b> first. Say the word and ask a named student to repeat it, then to guess the meaning from the example. Tap the blurred Vietnamese to reveal it. For words with several meanings, ask: <em>"Which meaning is in the passage?"</em> Teach stress: the stressed syllable comes after the ˈ mark.</p>
+ </details>
+ <div class="tools">
+  <input type="search" placeholder="Search words…" data-filter="v-pre" aria-label="Search pre-reading words">
+  <button class="tog" data-toggle="novn" aria-pressed="false">Hide Vietnamese</button>
+  <button class="tog" data-toggle="nodef" aria-pressed="false">Hide definitions</button>
+ </div>
+ <div class="vgrid" id="v-pre"></div>
+
+ <h3>Quick check: choose the right word</h3>
+ <ul class="ex-list" id="ex-pre"></ul>
+ <div class="btns"><button class="btn" data-check="ex-pre">Check answers</button><button class="btn ghost" data-show="ex-pre">Show answers</button><span class="res" id="ex-pre-res"></span></div>
+ <div class="send" data-part="pre-reading"><button class="btn send-btn">Submit Part 2 to my teacher</button><span class="send-st"></span></div>
+</div></section>
+
+<section class="band" id="reading-skills"><div class="wrap">
+ <p class="stage">Stage 3 · Reading skills · 8 min</p>
+ <h2>Before you read: predict, skim, scan</h2>
+ <div class="grid2">
+  <div class="box tip"><h4>Skimming = reading for the main idea</h4><ul><li>Read fast: the title, the subheading and the first line of each paragraph.</li><li>Don't stop at difficult words.</li><li>Ask: <em>What is this text about? What is the writer's opinion?</em></li></ul></div>
+  <div class="box tip"><h4>Scanning = looking for one detail</h4><ul><li>Know exactly what you are looking for: a number, a name, a date.</li><li>Move your eyes quickly down the text and stop only when you see it.</li><li>Numbers, capital letters and names are easy to spot.</li></ul></div>
+ </div>
+
+ <h3>The title: an idiom</h3>
+ <div class="vgrid" id="v-idiom"></div>
+
+ <h3>Predict (books open, passage covered)</h3>
+ <details class="reveal"><summary>Where are the Arctic and Antarctica? What happens there?</summary><p>The Arctic is the region around the North Pole; Antarctica is the continent around the South Pole. Tourism, scientific research and exploration happen there.</p></details>
+ <details class="reveal"><summary>What link is there between the title and the phrase <em>before it's too late</em>?</summary><p>Both suggest that tourists may not be able to go there in the future.</p></details>
+ <details class="reveal"><summary>What do you think <em>icy wildernesses</em> refers to?</summary><p>The Arctic and Antarctica: their wild, frozen landscapes. (Base word: <em>wild</em>.)</p></details>
+ <details class="reveal"><summary>What do you expect to read about in the passage?</summary><p>Something about the increase or change in the number of tourists going to these regions.</p></details>
+
+ <h3>Skim in 3 minutes</h3>
+ <div class="btns" style="align-items:center"><button class="btn" id="skimBtn">Start 3-minute timer</button><span class="score" id="skimT" style="margin-left:0">3:00</span></div>
+ <details class="reveal"><summary>Has the number of tourists going to the polar regions risen or fallen recently?</summary><p>Mostly risen. Arctic numbers grew a lot, although Antarctic visitors dropped last season.</p></details>
+ <details class="reveal"><summary>Will the number of tourists rise or fall in the future?</summary><p>Numbers have been rising, but new international agreements may make them fall in the future.</p></details>
+
+ <h3>Scanning race: what do these numbers refer to?</h3>
+ <p class="lead">You have 2 minutes. Scan the passage for each number, then choose.</p>
+ <div class="btns" style="align-items:center;margin-bottom:14px"><button class="btn" id="scanBtn">Start 2-minute race</button><span class="score" id="scanT" style="margin-left:0">2:00</span></div>
+ <div id="mcq-scan"></div>
+ <div class="send" data-part="reading-skills"><button class="btn send-btn">Submit Part 3 to my teacher</button><span class="send-st"></span></div>
+</div></section>
+
+<style>
+.people{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.people span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-weight:600}
+.lt{display:flex;gap:6px;flex-wrap:wrap}
+.lt button{width:48px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:800;font-family:Archivo,sans-serif}
+.lt button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.lt button.no{background:var(--bad);color:#fff;border-color:var(--bad)}
+.key{flex:1 1 260px}
+.mcq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.mcq p{margin:0 0 8px;font-weight:700}
+.mcq .opts{display:grid;gap:6px}
+.mcq .opts button{text-align:left;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:8px 12px}
+.mcq .opts button.ok{background:var(--okbg);border-color:var(--ok);font-weight:700}.mcq .opts button.no{background:var(--badbg);border-color:var(--bad)}
+.ex-list input.typed{width:200px}
+</style>
+
+<section class="band alt" id="reading-tasks"><div class="wrap">
+ <p class="stage">Stage 4 · Reading tasks · 18 min</p>
+ <h2>Summary completion and matching features</h2>
+ <p class="lead">Read the tips first. Then read the passage on the left and answer on the right (or use your Student's Book, pages 78–79). You can only see the answers after you submit Part 4.</p>
+
+ <div class="grid2">
+  <div class="box tip"><h4>Summary completion: how to do it</h4><ul>
+   <li>Read the <b>title</b> of the summary. It tells you which part of the passage to read.</li>
+   <li>Read the instructions: <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b>.</li>
+   <li>Predict the <b>type of word</b> for each gap: a time, a number, a country, a plural noun…</li>
+   <li>The answers <b>may not be in passage order</b>. Scan backwards and forwards.</li>
+   <li>Copy words <b>exactly</b> as they are spelled in the passage.</li>
+   <li>Finally, read your summary again: does it make sense and is the grammar correct?</li></ul></div>
+  <div class="box tip"><h4>Matching features: how to do it</h4><ul>
+   <li>Scan for the names (A–D) and <b>underline</b> them. Check the whole passage: a name can appear more than once.</li>
+   <li>The names are in the <b>same order</b> in the passage as in the box.</li>
+   <li>Underline the <b>key ideas</b> in each statement.</li>
+   <li>Read around each name carefully. Look for <b>paraphrase</b> (same meaning, different words).</li>
+   <li>You may use a letter <b>more than once</b>.</li></ul></div>
+ </div>
+ <details class="tnote"><summary>Teacher's note</summary>
+  <p>Before students read, ask them what kind of information each gap needs (the hints below show this). With a weaker group, do Question 1 together: "What are we looking for? (when tourism began) Which paragraph has dates?" After checking, ask a different student to explain each answer: "Where did you find it? Which words are the same in meaning?"</p>
+  <p><b>Locked answers:</b> students see the answers, the explanations and the answer locations only after they submit Part 4 (Part 7 for listening). To see everything without submitting, open the page with <b>#teacher</b> at the end of the link.</p>
+  <p><b>Correction:</b> share your screen and use the passage panel. Click <b>Show answer locations</b> to mark where each answer is (Q1–12). Choose a pen colour and drag over any words to highlight them; use the eraser to remove a highlight.</p>
+ </details>
+
+ <div class="split">
+  <div class="left">
+   <div class="hlp" data-src="reading" data-lock="reading-tasks" data-title="The passage: Here today, gone tomorrow" data-empty="Read the passage in your Student's Book, pages 78–79."></div>
+  </div>
+  <div class="right">
+   <div class="hlp" data-src="qsum" data-title="Questions 1–7: Polar tourism, the figures" data-empty="Read Questions 1–7 in your Student's Book, page 79."></div>
+   <p class="sheet">Answer sheet · NO MORE THAN TWO WORDS AND/OR A NUMBER</p>
+   <ul class="ex-list" id="tx-sum"></ul>
+   <p class="lockmsg" data-part="reading-tasks">Answers appear here after you submit Part 4.</p><p class="res" id="tx-sum-res"></p>
+
+   <div class="hlp" data-src="qmatch" data-title="Questions 8–12: match each statement with the correct person" data-empty="Read Questions 8–12 in your Student's Book, page 79."></div>
+   <div class="people"><span>A Louisa Richardson</span><span>B Rod Downie</span><span>C Frigg Jørgensen</span><span>D Prisca Campbell</span></div>
+   <p class="sheet">Answer sheet · You may use any letter more than once</p>
+   <ul class="ex-list" id="lt-match"></ul>
+   <p class="lockmsg" data-part="reading-tasks">Answers appear here after you submit Part 4.</p><p class="res" id="lt-match-res"></p>
+   <div class="send" data-part="reading-tasks"><button class="btn send-btn">Submit Part 4 (Reading Q1–12)</button><span class="send-st"></span></div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.ptable{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.ptable th,.ptable td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.ptable th{background:var(--sea);color:#fff;font-family:Archivo,sans-serif;font-weight:700}
+.picker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;align-items:stretch}
+.picker .name{font-family:Archivo,sans-serif;font-size:clamp(30px,5vw,46px);color:var(--red);display:grid;place-items:center;min-height:120px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:14px}
+.picker textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);font-size:16px}
+@media(max-width:700px){.picker{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+</style>
+
+<section class="band" id="post-reading"><div class="wrap">
+ <p class="stage">Stage 5 · Post-reading · 10 min</p>
+ <h2>Same meaning, different words</h2>
+ <p class="lead">IELTS questions almost never use the same words as the passage. They <b>paraphrase</b>. Find the words in the passage that mean the same as the words from Questions 8–12.</p>
+ <ul class="ex-list" id="ex-para"></ul>
+ <div class="btns"><button class="btn" data-check="ex-para">Check answers</button><button class="btn ghost" data-show="ex-para">Show answers</button><span class="res" id="ex-para-res"></span></div>
+
+ <h3>Useful words from the passage</h3>
+ <div class="tools">
+  <input type="search" placeholder="Search words…" data-filter="v-post" aria-label="Search post-reading words">
+  <button class="tog" data-toggle="novn" aria-pressed="false">Hide Vietnamese</button>
+  <button class="tog" data-toggle="nodef" aria-pressed="false">Hide definitions</button>
+ </div>
+ <div class="vgrid" id="v-post"></div>
+
+ <h3>Language for figures: rise and fall</h3>
+ <div class="box tip"><h4>How the passage talks about numbers</h4><ul>
+  <li><b>more than / over</b> 1.5 million = a bigger number than 1.5 million</li>
+  <li>a rise <b>of</b> 7.3 percent · numbers rose <b>by</b> 7.3 percent (<b>by</b> = how much something changed)</li>
+  <li><b>from</b> about a million <b>to</b> more than 1.5 million</li>
+  <li><b>twice the number</b> = 2 × the number · <b>as many as</b> 800 = up to 800 (the maximum)</li>
+  <li>rise, increase, grow ↑ &nbsp;·&nbsp; fall, drop, decrease ↓</li></ul></div>
+ <ul class="ex-list" id="ex-fig"></ul>
+ <div class="btns"><button class="btn" data-check="ex-fig">Check answers</button><button class="btn ghost" data-show="ex-fig">Show answers</button><span class="res" id="ex-fig-res"></span></div>
+
+ <h3>Discuss in small groups</h3>
+ <div class="grid2">
+  <div class="box"><b>1.</b> Are there other places in the world where large numbers of tourists are harming the environment?<br><b>2.</b> Should governments limit tourist numbers in some places? Why? / Why not?</div>
+  <div class="box"><b>Idea bank.</b> Problems: air travel, traffic, rubbish, new hotels and buildings, damage to beaches and coral, crowded old towns. Benefits: jobs, money, development, new roads.<br><b>Places to talk about:</b> Ha Long Bay, Sa Pa, Hoi An, Maya Bay in Thailand (closed to tourists for several years to let nature recover), Venice.</div>
+ </div>
+ <div class="box"><b>Speaking frames:</b> In my opinion, governments should / shouldn't … because … · For example, in … · On the other hand, … · I agree with … but …</div>
+ <div class="wbox"><label for="w-discuss">After your discussion: should governments limit tourist numbers in some places? Write 3–4 sentences with a reason and an example.</label><textarea id="w-discuss"></textarea></div>
+ <div class="send" data-part="post-reading"><button class="btn send-btn">Submit Part 5 to my teacher</button><span class="send-st"></span></div>
+
+ <h3>Who speaks next?</h3>
+ <div class="picker">
+  <div class="name" id="pickName" aria-live="polite">Ready?</div>
+  <div><label for="names" style="font-weight:600">Student names (one per line). The list stays in this browser.</label>
+   <textarea id="names"></textarea>
+   <div class="btns"><button class="btn" id="pickBtn">Pick a speaker</button><button class="btn ghost" id="pickReset">Start again</button></div></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="tourism-tourist"><div class="wrap">
+ <p class="stage">Stage 6 · Vocabulary · 10 min</p>
+ <h2>Tourism or tourist?</h2>
+ <p class="lead">IELTS candidates often confuse these two words. Remember: <b>tourism</b> is the business or activity; a <b>tourist</b> is a person.</p>
+ <table class="ptable stack">
+  <thead><tr><th>Word</th><th>Pronunciation</th><th>Type</th><th>Meaning</th><th>Example</th></tr></thead>
+  <tbody>
+   <tr><td><b>tourism</b> <button class="say mini" data-t="tourism" aria-label="Listen: tourism"></button></td><td class="ipa">/ˈtʊərɪzəm/</td><td>noun, uncountable [U]</td><td>the business of providing services for people on holiday, such as travel, hotels and entertainment<span class="vn">ngành du lịch, hoạt động du lịch</span></td><td><i>Tourism is an important global industry.</i></td></tr>
+   <tr><td><b>tourist</b> <button class="say mini" data-t="tourist" aria-label="Listen: tourist"></button></td><td class="ipa">/ˈtʊərɪst/</td><td>noun, countable [C]</td><td>a person who visits a place for pleasure and does not live there<span class="vn">khách du lịch</span></td><td><i>Millions of tourists visit Rome every year.</i></td></tr>
+  </tbody>
+ </table>
+ <div class="grid2" style="margin-top:16px">
+  <div class="box tip"><h4>Grammar rules</h4><ul>
+   <li><b>tourism</b> is uncountable: no <i>a</i>, no plural <i>-s</i>, and it takes a singular verb: <i>Tourism <b>harms</b> …</i></li>
+   <li><b>tourist</b> is countable: <i>a tourist, two tourists, many tourists</i>.</li>
+   <li><i>the number of <b>tourists</b></i> (people you count) but <i>the amount of <b>tourism</b></i>.</li>
+   <li>Both can work like adjectives before another noun: <i>tourist destination, tourism industry</i>.</li></ul></div>
+  <div class="box"><h4 style="margin:0 0 8px;font-family:Archivo,sans-serif">Compound nouns (tap to listen)</h4><div id="compounds" style="display:flex;flex-wrap:wrap;gap:8px"></div></div>
+ </div>
+
+ <h3>Exercise A: choose the correct word</h3>
+ <ul class="ex-list" id="ex-tt"></ul>
+ <div class="btns"><button class="btn" data-check="ex-tt">Check answers</button><button class="btn ghost" data-show="ex-tt">Show answers</button><span class="res" id="ex-tt-res"></span></div>
+
+ <h3>Exercise B: correct or wrong?</h3>
+ <p class="lead">Decide if each sentence is correct. If it is wrong, say the correct sentence out loud before you check.</p>
+ <ul class="ex-list" id="jd-err"></ul>
+ <p class="res" id="jd-err-res"></p>
+ <div class="send" data-part="tourism-tourist"><button class="btn send-btn">Submit Part 6 to my teacher</button><span class="send-st"></span></div>
+</div></section>
+
+<section class="band" id="listening"><div class="wrap">
+ <p class="stage">Stage 7 · Listening · 20 min</p>
+ <h2>A visit to the science museum</h2>
+ <p class="lead">You will hear a tour guide welcoming visitors to a science museum (Student's Book, tracks 13 and 14). Learn these words first.</p>
+ <details class="tnote"><summary>Teacher's note</summary>
+  <p>Warm-up: "Describe the last time you visited a museum." Give each student 30 seconds and call them by name. Then teach the words below; focus on the stress changes (<i>permit</i>, <i>desert</i>, <i>entrance</i>) and the spelling trap <i>desert / dessert</i>. Play each recording once only, as in the real test, and give time to check spelling.</p>
+ </details>
+ <div class="tools">
+  <input type="search" placeholder="Search words…" data-filter="v-lis" aria-label="Search listening words">
+  <button class="tog" data-toggle="novn" aria-pressed="false">Hide Vietnamese</button>
+  <button class="tog" data-toggle="nodef" aria-pressed="false">Hide definitions</button>
+ </div>
+ <div class="vgrid" id="v-lis"></div>
+
+ <h3>Exam tips</h3>
+ <div class="grid2">
+  <div class="box tip"><h4>Sentence completion</h4><ul>
+   <li>Read the instructions: how many words can you write?</li>
+   <li>Underline the key words in each sentence and use them to follow the recording.</li>
+   <li>You will hear words with a <b>similar meaning</b>, not the same words.</li>
+   <li>Check your completed sentence is grammatically correct (singular or plural?).</li></ul></div>
+  <div class="box tip"><h4>Table completion</h4><ul>
+   <li>Use the <b>title and column headings</b> to know what to listen for.</li>
+   <li>Look at the words around each gap: <i>a ___ of dinosaur</i> needs a word that starts with a consonant sound.</li>
+   <li>Check spelling, times (1.45 p.m.) and numbers.</li>
+   <li>Don't write unnecessary or extra words.</li></ul></div>
+ </div>
+
+ <h3>Before you listen: what type of information do you need?</h3>
+ <p class="lead">Read Questions 1–10 below. Choose the type of information each gap needs.</p>
+ <ul class="ex-list" id="ex-type"></ul>
+ <div class="btns"><button class="btn" data-check="ex-type">Check answers</button><button class="btn ghost" data-show="ex-type">Show answers</button><span class="res" id="ex-type-res"></span></div>
+
+ <h3>Listening test: Track 13 (Questions 1–5) and Track 14 (Questions 6–10)</h3>
+ <p class="lead">The recording stops at 8:26. Listen once, as in the real test. Read the questions on the left and write your answers on the right.</p>
+ <div class="split">
+  <div class="left">
+   <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/njmo1GEbJGg?start=0&amp;end=506&amp;rel=0" title="Listening: Tracks 13 and 14" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe></div>
+   <p style="font-size:15px;color:var(--muted);margin:0 0 8px">Player not showing? Open the audio on <a href="https://www.youtube.com/watch?v=njmo1GEbJGg">YouTube</a> and stop at 8:26.</p>
+   <div class="hlp" data-src="qlis" data-title="Questions 1–10" data-empty="Read Questions 1–10 (sentence completion and the 3D Film Choice table) in your Student's Book."></div>
+  </div>
+  <div class="right">
+   <p class="sheet">Answer sheet · NO MORE THAN TWO WORDS AND/OR A NUMBER</p>
+   <ul class="ex-list" id="tx-lis"></ul>
+   <p class="lockmsg" data-part="listening">Answers appear here after you submit Part 7.</p><p class="res" id="tx-lis-res"></p>
+   <h3>Listen again: words with a similar meaning</h3>
+   <p>What words does the speaker use for the key words in Questions 1–5?</p>
+   <ul class="ex-list" id="ex-syn"></ul>
+   <p class="lockmsg" data-part="listening">Answers appear here after you submit Part 7.</p><p class="res" id="ex-syn-res"></p>
+   <div class="send" data-part="listening"><button class="btn send-btn">Submit Part 7 (Listening)</button><span class="send-st"></span></div>
+  </div>
+ </div>
+
+ <h3>Correction: the script</h3>
+ <div class="scriptwrap" data-part="listening">
+  <p class="lockmsg" data-part="listening">The script opens after you submit Part 7.</p>
+  <div class="scripts">
+   <p class="lead">Read the script and find the answers. <b>Show answer locations</b> marks Questions 1–10; <b>Show paraphrases</b> marks the words that mean the same as the key words in the questions.</p>
+   <div class="hlp" data-src="s13" data-lock="listening" data-title="Track 13: welcome to the museum (Questions 1–5)"></div>
+   <div class="hlp" data-src="s14" data-lock="listening" data-title="Track 14: 3D film choice (Questions 6–10)"></div>
+  </div>
+ </div>
+
+</div></section>
+
+<style>
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px}
+.board div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.board b{display:block;font-family:Archivo,sans-serif;font-size:24px;color:var(--sea)}
+.exit textarea{width:100%;min-height:70px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);font-size:16px;margin:4px 0 10px}
+.foot{font-size:14px;color:var(--muted);padding:20px max(5vw,16px) 40px;text-align:center}
+</style>
+<section class="band alt" id="wrap-up"><div class="wrap">
+ <p class="stage">Stage 8 · Wrap-up · 5 min</p>
+ <h2>Your score today</h2>
+ <div class="board" id="board"></div>
+ <h3>Exit ticket</h3>
+ <div class="exit box">
+  <label for="e1"><b>One new word I learned today, and an example sentence:</b></label><textarea id="e1"></textarea>
+  <label for="e2"><b>One IELTS tip I will remember:</b></label><textarea id="e2"></textarea>
+  <label for="e3"><b>Tourism or tourist? Write one correct sentence with each word:</b></label><textarea id="e3"></textarea>
+  <div class="btns"><button class="btn ghost" id="copyExit">Copy my exit ticket</button><button class="btn ghost" id="resetAll">Reset all exercises</button><span class="res" id="copyRes"></span></div>
+ </div>
+ <div class="send" data-part="wrap-up"><button class="btn send-btn">Submit my exit ticket</button><span class="send-st"></span></div>
+ <div class="send" data-part="all"><button class="btn send-btn">Submit ALL parts in one email</button><span class="send-st"></span></div>
+</div></section>
+<p class="foot">Lesson material based on Complete IELTS Bands 4–5. Pronunciation uses your device's built-in voices, so the sound may differ slightly between devices.</p>
+
+<!-- ================= TEACHER: TEXTS FOR THE CORRECTION PANELS =================
+ EASIEST: upload your text file to the same GitHub folder as this page and name it
+ tourism-texts.txt. The page reads it and fills every panel automatically.
+ Or paste each text between its two tags below (empty line between paragraphs).
+ Texts pasted with "Paste / edit text" or "Import texts" stay in your own browser. -->
+<script type="text/plain" id="src-reading">
+*The Arctic and Antarctica are now within reach of the modern tourist, with many going to see these icy wildernesses before it’s too late. Christian Amodeo reports on the growth of polar tourism.*
+
+Travel at the North and South Poles has become an expensive leisure activity, suitable for tourists of all ages. The poles may be inhospitable places, but they are seeing increasing numbers of visitors.
+
+Annual figures for the Arctic, where tourism has existed since the 19th century, have increased from about a million in the early 1990s to more than 1.5 million today. This is partly because of the lengthening summer season brought about by climate change.
+
+Most visitors arrive by ship. In 2007, 370,000 cruise passengers visited Norway, twice the number that arrived in 2000. Iceland, a country where tourism is the second-largest industry, has enjoyed an annual growth rate of nine percent since 1990. Meanwhile, Alaska received some 1,029,800 passengers, a rise of 7.3 percent from 2006. Greenland has seen the most rapid growth in marine tourism, with a sharp increase in cruise-ship arrivals of 250 percent since 2004.
+
+The global economic downturn may have affected the annual 20.6 percent rate of increase in visitors to the Antarctic – last season saw a drop of 17 percent to 38,200 – but there has been a 760 percent rise in land-based tourism there since 1997. More people than ever are landing at fragile sites, with light aircraft, helicopters and all-terrain vehicles increasingly used for greater access, while in the past two seasons, ‘fly–sail’ operations have begun. These deliver tourists by air to ships, so far more groups can enjoy a cruise in a season; large cruise ships capable of carrying up to 800 passengers are not uncommon.
+
+In addition, it seems that a high number of visitors return to the poles. ‘Looking at six years’ worth of data, of the people who have been to the polar regions, roughly 25 percent go for a second time,’ says Louisa Richardson, a senior marketing executive at tour operator Exodus.
+
+In the same period that tourism has exploded, the ‘health’ of the poles has ‘deteriorated’. ‘The biggest changes taking place in the Antarctic are related to climate change,’ says Rod Downie, Environmental Manager with the British Antarctic Survey (BAS). Large numbers of visitors increase these problems.
+
+Although polar tourism is widely accepted, there have been few regulations up until recently. At the meeting of the Antarctic Treaty in Baltimore, the 28 member nations adopted proposals for limits to tourist numbers. These included safety codes for tourist vessels in Antarctic waters, and improved environmental protection for the continent. They agreed to prevent ships with more than 500 passengers from landing in Antarctica, as well as limit the number of passengers going ashore to a maximum of 100 at any one time, with a minimum of one guide for every 20 tourists. ‘Tourism in Antarctica is not without its risks,’ says Downie. ‘After all, Antarctica doesn’t have a coastguard rescue service.’
+
+‘So far, no surveys confirm that people are going quickly to see polar regions before they change,’ says Frigg Jørgensen, General Secretary of the Association of Arctic Expedition Cruise Operators (AECO). ‘However, Hillary Clinton and many other big names have been to Svalbard in the northernmost part of Norway to see the effects of climate change. The associated media coverage could influence others to do the same.’
+
+These days, rarely a week passes without a negative headline in the newspapers. The suffering polar bear has become a symbol of a warming world, its plight a warning that the clock is ticking. It would seem that this ticking clock is a small but growing factor for some tourists. ‘There’s an element of “do it now”,’ acknowledges Prisca Campbell, Marketing Director of Quark Expeditions, which takes 7,000 people to the poles annually. Leaving the trip until later, it seems, may mean leaving it too late.
+
+Adapted from *Geographical* magazine
+</script>
+<script type="text/plain" id="src-s13">
+Good morning, everyone, and welcome to the museum. Um … there are a few points that you need to remember, so, before you go in, I’ll just run through them. Then you can all go off and have a good time!
+
+So, first of all, you’ve all paid and you all have a ticket that allows you to go anywhere in the museum and includes one trip to the 3D cinema. So you need to make sure that you put the ticket somewhere that is secure but easy to find. This is partly because you’ll need to show it to our staff if you decide to go out at any time – there are two restaurants which are outdoors, for example – and, um, anyone who does decide to go outside should go and come back through the grey gates. Please don’t use the emergency exits unless there really is an emergency!
+
+Now, I’m afraid that if you want to take photographs, you have to purchase a permit at the entrance … we don’t allow visitors to take photographs of anything in the museum unless they have a permit. If you’d like a picture of you and your friends at any time, just let us know. We have a number of professional photographers who’ll take a photo for you.
+
+Um, another thing is that you must keep everything that belongs to you with you all the time. A lot of people will come to the museum during the day – you’ll probably be here for most of the day yourselves – so don’t lose your wallet and make sure you don’t leave your mobile phone anywhere. It’s easily done, and we aren’t responsible for any losses while you’re here.
+
+Er, as I mentioned earlier, you can go and see any of the films that are on in the 3D cinema. I’ll tell you about those in a minute – there’s also a schedule on the back of the museum guide.
+
+I suggest you get to the cinema entrance roughly five minutes early … It takes very little time to seat everyone, so you won’t be waiting for the show to begin.
+
+Well, I think those are all the instructions I need to give you …
+</script>
+<script type="text/plain" id="src-s14">
+OK … the films which are on today are being shown at different times. They’re also about some amazing subjects. Let me tell you a little bit about them.
+
+The first one is called *The Secrets of the Nile* and starts in half an hour at ten o’clock. It’s a beautiful film and it tells the story of the journey that was made down the river Nile for the very first time … starting in the mountains of Ethiopia and passing through the Sudan and Egypt before reaching the Mediterranean Sea. You’ll accompany the travellers as they explore some of Africa’s truly amazing landscapes.
+
+The second film moves off land and into the sea. It’s called *Wild Ocean*, and this one begins at 11.45. So you have some time to look round the museum first if you choose this title. In this film, you’ll join the huge number of fish and other animals that live far down near the bottom of the sea. You’ll see them search for food, migrate and fight for survival.
+
+*Dinosaurs Alive* is the third film showing today. It starts at 1.45 p.m. and runs for just 30 minutes. This is a film for people who like special effects because there are plenty of them! Scientists now have a lot of evidence to show that some animals from the dinosaur family are still living on Earth. So in this film, you’ll live with a new species of dinosaur that has been re-created using computers.
+
+Our final film today is simply titled *Arabia*. It starts at 2.30 and is a little longer than the others, but it’s a really wonderful experience. You’ll ride through the desert on a camel. You’ll also dive among the treasures of the Red Sea where you’ll explore the ruins of an amazing lost city.
+
+Well, these are all magical experiences, so I’ll let you decide what you want to see. If anyone has any questions …
+</script>
+<script type="text/plain" id="src-qsum">
+Complete the summary below.
+
+Choose **NO MORE THAN TWO WORDS AND/OR A NUMBER** from the passage for each answer.
+
+Tourism in the Arctic began in the **1** __________, and visitor numbers have risen since that time. These days, over **2** __________ people travel there, mostly by ship. The country with the greatest increase in visitors is **3** __________. Tourism has expanded in the Arctic because the **4** __________ lasts longer than it used to.
+
+Travel to the Antarctic has fallen by **5** __________ over the past year. However, many more people are using small planes and **6** __________ to land on the ice. Aircraft are also taking visitors to huge ships that hold as many as **7** __________ tourists.
+</script>
+<script type="text/plain" id="src-qmatch">
+Look at the following statements and the list of people below.
+
+Match each statement with the correct person, **A–D**.
+
+**NB** You may use any letter more than once.
+
+8. Some tourists believe they should not delay their trip to the poles.
+9. There are some dangers to travelling in Antarctica.
+10. Some famous people have travelled to polar regions to look at the impacts of global warming.
+11. Some tourists make more than one trip to the poles.
+12. There is no evidence that visitors are hurrying to the poles.
+</script>
+<script type="text/plain" id="src-qlis">
+### Questions 1–5
+
+Complete the sentences below.
+
+Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.
+
+1. Keep your __________ in a safe place throughout your visit.
+2. Pass through the __________ to enter and leave the museum.
+3. You need to buy a __________ if you want to use a camera in the museum.
+4. Look after your __________ and mobile phone.
+5. Arrive at the cinema about __________ before the start of the show.
+
+### Questions 6–10
+
+Complete the table below.
+
+Write **NO MORE THAN TWO WORDS AND/OR A NUMBER** for each answer.
+
+### 3D Film Choice
+
+| name of film | time | what you will see |
+|---|---|---|
+| *The Secrets of the Nile* | 10.00 a.m. | The first **6** __________ along the river Nile |
+| **7** __________ *Ocean* | 11.45 a.m. | Life at the bottom of the sea |
+| *Dinosaurs Alive* | **8** __________ | A re-creation of a **9** __________ of dinosaur |
+| *Arabia* | 2.30 p.m. | A trip across the **10** __________ and a dive in the Red Sea |
+</script>
+
+<script>
+{
+const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+const REV={},LTf={},MQf={},JSf={};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- vocabulary data ---------- */
+const PRE=[
+{w:'polar',ipa:'/ˈpəʊlə(r)/',s:[{p:'adjective',d:'connected with, or near, the North Pole or the South Pole',vn:'thuộc vùng cực (Bắc Cực / Nam Cực)',ex:['Polar bears live in the Arctic.','Tourism in the polar regions is growing fast.']},{p:'adjective',d:'(of two things) completely opposite',vn:'hoàn toàn trái ngược',ex:['My brother and I are polar opposites: he loves parties and I love quiet evenings.']}]},
+{w:'inhospitable',ipa:'/ˌɪnhɒˈspɪtəbl/',s:[{p:'adjective',d:'(of a place) difficult to stay or live in, especially because of the weather',vn:'khắc nghiệt, khó sinh sống',ex:['Antarctica is one of the most inhospitable places on Earth.']},{p:'adjective',d:'(of people) not friendly or welcoming to visitors',vn:'không hiếu khách',ex:['The hotel staff were cold and inhospitable.']}],note:'Opposite: hospitable. Noun: hospitality (lòng hiếu khách).'},
+{w:'wilderness',ipa:'/ˈwɪldənəs/',s:[{p:'noun',d:'a large area of land that has never been developed or farmed',vn:'vùng hoang dã',ex:['Tourists want to see the icy wildernesses before they change.']},{p:'noun',d:'a place that people do not take care of or control',vn:'nơi bỏ hoang, hoang tàn',ex:['After years without a gardener, the garden became a wilderness.']}],note:'Base word: wild. icy wilderness = a frozen, wild place.'},
+{w:'within reach',ipa:'/wɪˈðɪn riːtʃ/',s:[{p:'phrase',d:'possible to achieve or to pay for',vn:'trong tầm với, có thể đạt được / chi trả được',ex:['Polar travel is now within reach of ordinary tourists.']},{p:'phrase',d:'near enough to touch or to get to easily',vn:'ở gần, trong tầm tay',ex:['Keep your phone within reach during the trip.']}],note:'Opposite: out of reach. Keep medicine out of reach of children.'},
+{w:'leisure',ipa:'/ˈleʒə(r)/',s:[{p:'noun',d:'time when you are not working or studying and can relax and do things you enjoy',vn:'thời gian rảnh rỗi, giải trí',ex:['Travelling to the poles has become an expensive leisure activity.','I don’t have much leisure time during exam season.']},{p:'phrase',d:'at your leisure: when it is convenient for you',vn:'lúc nào thuận tiện',ex:['You can read the information at your leisure.']}],note:'American pronunciation: /ˈliːʒər/.'},
+{w:'cruise',ipa:'/kruːz/',q:'Q2',s:[{p:'noun',d:'a journey by sea, visiting different places, especially as a holiday',vn:'chuyến du ngoạn bằng tàu biển',ex:['They went on an Arctic cruise last summer.','Most visitors to Norway arrive as cruise passengers.']},{p:'verb',d:'to travel by ship, visiting different places',vn:'đi du ngoạn bằng tàu',ex:['We cruised along the coast of Greenland.']},{p:'verb',d:'(of a car, plane, etc.) to travel at a steady speed',vn:'chạy / bay ở tốc độ ổn định',ex:['The plane cruised at 10,000 metres.']}]},
+{w:'passenger',ipa:'/ˈpæsɪndʒə(r)/',q:'Q7',s:[{p:'noun',d:'a person who is travelling in a car, bus, train, plane or ship and who is not driving it or working on it',vn:'hành khách',ex:['Large cruise ships can carry up to 800 passengers.','I sat in the passenger seat next to my dad.']}]},
+{w:'annual',ipa:'/ˈænjuəl/',s:[{p:'adjective',d:'happening or done once every year',vn:'hằng năm, thường niên',ex:['Our school has an annual sports day in June.']},{p:'adjective',d:'calculated over a period of one year',vn:'tính theo năm',ex:['Iceland has enjoyed an annual growth rate of nine percent.']}],note:'Adverb: annually. Quark Expeditions takes 7,000 people to the poles annually.'},
+{w:'marine',ipa:'/məˈriːn/',q:'Q3',s:[{p:'adjective',d:'connected with the sea and the animals and plants that live there',vn:'thuộc về biển, sinh vật biển',ex:['Divers love the colourful marine life around the island.']},{p:'adjective',d:'connected with ships or travelling by sea',vn:'liên quan đến tàu biển, đường biển',ex:['Greenland has seen the most rapid growth in marine tourism.']},{p:'noun',d:'a soldier who is trained to serve on land or at sea',vn:'lính thủy đánh bộ',ex:['Her grandfather was a marine.']}]},
+{w:'economic downturn',ipa:'/ˌiːkəˈnɒmɪk ˈdaʊntɜːn/',q:'Q5',s:[{p:'noun',d:'a period when the economy becomes weaker and there is less business activity',vn:'suy thoái kinh tế',ex:['Fewer people travelled abroad during the economic downturn.']}],note:'Opposite: an upturn / a boom (sự bùng nổ kinh tế).'},
+{w:'fragile',ipa:'/ˈfrædʒaɪl/',s:[{p:'adjective',d:'easily broken or damaged',vn:'dễ vỡ, dễ bị hư hại',ex:['More people than ever are landing at fragile sites.','Be careful: the glass is fragile.']},{p:'adjective',d:'weak and uncertain; easily destroyed',vn:'mong manh, bấp bênh',ex:['The peace between the two countries is fragile.']},{p:'adjective',d:'(of a person) not strong and likely to become ill',vn:'yếu ớt',ex:['My grandmother is quite fragile now.']}],note:'American pronunciation: /ˈfrædʒl/.'},
+{w:'helicopter',ipa:'/ˈhelɪkɒptə(r)/',q:'Q6',s:[{p:'noun',d:'an aircraft without wings that has large blades on top that go round',vn:'máy bay trực thăng',ex:['Tourists use light aircraft and helicopters to reach the ice.']}],note:'light aircraft = small planes (máy bay hạng nhẹ).'},
+{w:'all-terrain vehicle',ipa:'/ˌɔːl təˈreɪn ˈviːəkl/',s:[{p:'noun',d:'a small vehicle with large wheels that is designed to be driven over rough ground',vn:'xe địa hình (ATV)',ex:['All-terrain vehicles take visitors across the ice.']}],note:'terrain /təˈreɪn/ = an area of land (địa hình). Short form: ATV.'},
+{w:'deteriorate',ipa:'/dɪˈtɪəriəreɪt/',s:[{p:'verb',d:'to become worse',vn:'trở nên tệ hơn, xấu đi',ex:['As tourism has grown, the health of the poles has deteriorated.','The weather deteriorated, so we cancelled the boat trip.']},{p:'verb',d:'deteriorate into something: to change into a worse situation',vn:'chuyển thành (tình huống tệ hơn)',ex:['The discussion deteriorated into an argument.']}],note:'Noun: deterioration. Opposite: improve.'},
+{w:'regulation',ipa:'/ˌreɡjuˈleɪʃn/',s:[{p:'noun [C]',d:'an official rule made by a government or another authority',vn:'quy định, điều lệ',ex:['There were few regulations for polar tourism until recently.','Ships must follow strict safety regulations.']},{p:'noun [U]',d:'controlling something by using rules',vn:'sự quản lý, sự điều tiết',ex:['Many people want stronger regulation of tourism.']}],note:'Verb: regulate.'},
+{w:'ashore',ipa:'/əˈʃɔː(r)/',q:'Q7 trap',s:[{p:'adverb',d:'towards, onto or on land, after being on water',vn:'lên bờ, vào bờ',ex:['Only 100 passengers may go ashore at one time.','The sailors spent the day ashore.']}],note:'go ashore = get off a ship onto land. Don’t confuse the limit for going ashore with the size of the ships.'},
+{w:'coastguard',ipa:'/ˈkəʊstɡɑːd/',q:'Q9',s:[{p:'noun',d:'an organization (or a person in it) that watches the sea near the coast to help people or ships in danger and to stop illegal activities',vn:'lực lượng tuần duyên, cứu hộ bờ biển',ex:['Antarctica doesn’t have a coastguard rescue service.']}]},
+{w:'plight',ipa:'/plaɪt/',s:[{p:'noun',d:'a difficult and sad situation',vn:'cảnh ngộ khó khăn, hoàn cảnh bi đát',ex:['The plight of the polar bear shows that the world is getting warmer.','The film shows the plight of homeless people.']}]}
+];
+
+const IDIOM=[{w:'here today, gone tomorrow',ipa:'/ˌhɪə təˈdeɪ ˌɡɒn təˈmɒrəʊ/',s:[{p:'idiom',d:'used to say that something lasts only a short time and then disappears',vn:'hôm nay còn, ngày mai mất; chóng tàn',ex:['Fashion trends are here today, gone tomorrow.','The polar ice may be here today, gone tomorrow.']}],note:'Why is this the title? The ice and wildlife at the poles are changing, so tourists want to see them before it’s too late.'}];
+
+const POST=[
+{w:'delay',ipa:'/dɪˈleɪ/',q:'Q8',s:[{p:'verb',d:'to not do something until a later time',vn:'trì hoãn',ex:['Some tourists think they should not delay their trip to the poles.']},{p:'verb',d:'to make somebody or something late',vn:'làm chậm trễ',ex:['Our flight was delayed by heavy snow.']},{p:'noun',d:'a period of time when somebody or something has to wait',vn:'sự chậm trễ',ex:['There was a two-hour delay at the airport.']}],note:'Paraphrase in the passage: not delay = do it now.'},
+{w:'risk',ipa:'/rɪsk/',q:'Q9',s:[{p:'noun',d:'the possibility of something bad happening',vn:'rủi ro, nguy cơ',ex:['Tourism in Antarctica is not without its risks.']},{p:'verb',d:'to put something valuable, such as your life, in danger',vn:'liều, đánh liều',ex:['He risked his life to save the child.']},{p:'phrase',d:'at risk: in danger of being harmed or lost',vn:'gặp nguy cơ',ex:['Many polar animals are at risk because of climate change.']}],note:'danger /ˈdeɪndʒə(r)/ ≈ risk. dangerous ≈ risky.'},
+{w:'impact',ipa:'/ˈɪmpækt/',q:'Q10',s:[{p:'noun',d:'the powerful effect that something has on somebody or something',vn:'tác động, ảnh hưởng',ex:['Famous people visit the Arctic to see the impact of global warming.']},{p:'noun',d:'the act of one object hitting another; the force of this',vn:'sự va chạm, lực va đập',ex:['The front of the car was destroyed on impact.']},{p:'verb',d:'/ɪmˈpækt/ to have an effect on something',vn:'tác động đến',ex:['Large numbers of visitors impact the environment.']}],note:'Stress: noun ˈIMpact, verb imˈPACT.'},
+{w:'effect',ipa:'/ɪˈfekt/',q:'Q10',s:[{p:'noun',d:'a change that somebody or something causes in somebody or something else; a result',vn:'ảnh hưởng, kết quả, tác dụng',ex:['Many big names have been to Svalbard to see the effects of climate change.','The medicine had no effect.']}],note:'effect = noun; affect /əˈfekt/ = verb. The downturn affected tourism. = It had an effect on tourism.'},
+{w:'global warming',ipa:'/ˌɡləʊbl ˈwɔːmɪŋ/',q:'Q10',s:[{p:'noun',d:'the increase in temperature of the earth’s atmosphere, caused by gases such as carbon dioxide',vn:'sự nóng lên toàn cầu',ex:['Global warming is making the ice at the poles melt.']}],note:'Paraphrase in the passage: global warming ≈ climate change / a warming world.'},
+{w:'climate change',ipa:'/ˈklaɪmət tʃeɪndʒ/',q:'Q10',s:[{p:'noun',d:'changes in the earth’s weather, especially the increase in temperature caused by human activity',vn:'biến đổi khí hậu',ex:['The summer season in the Arctic is longer because of climate change.']}]},
+{w:'hurry',ipa:'/ˈhʌri/',q:'Q12',s:[{p:'verb',d:'to do something more quickly than usual because there is not much time',vn:'vội vàng, khẩn trương',ex:['There is no evidence that visitors are hurrying to the poles.']},{p:'noun',d:'(be) in a hurry: needing to do something quickly',vn:'đang vội',ex:['Sorry, I can’t talk now. I’m in a hurry.']}],note:'Paraphrase in the passage: hurrying = quickly going.'},
+{w:'evidence',ipa:'/ˈevɪdəns/',q:'Q12',s:[{p:'noun [U]',d:'the facts, signs or objects that make you believe that something is true',vn:'bằng chứng, chứng cứ',ex:['There is no evidence that tourists are rushing to the poles.']},{p:'noun [U]',d:'information that is used in a court of law',vn:'chứng cứ (trước tòa)',ex:['The police found new evidence.']}],note:'Uncountable: a piece of evidence, NOT an evidence / evidences.'},
+{w:'survey',ipa:'/ˈsɜːveɪ/',q:'Q12',s:[{p:'noun',d:'an investigation of the opinions or behaviour of a group of people, done by asking them questions',vn:'cuộc khảo sát',ex:['So far, no surveys confirm that people are rushing to the poles.']},{p:'noun',d:'the act of examining and measuring an area of land or a building',vn:'sự khảo sát, đo đạc (đất, nhà)',ex:['They did a survey of the house before buying it.']},{p:'verb',d:'/səˈveɪ/ to ask a group of people questions to find out their opinions',vn:'khảo sát',ex:['We surveyed 200 tourists about their holidays.']}],note:'Stress: noun ˈSURvey, verb surˈVEY.'},
+{w:'confirm',ipa:'/kənˈfɜːm/',s:[{p:'verb',d:'to state or show that something is definitely true or correct',vn:'xác nhận, chứng thực',ex:['The figures confirm that tourism is growing.']},{p:'verb',d:'to make an arrangement or a booking definite',vn:'xác nhận (đặt chỗ, lịch hẹn)',ex:['Please confirm your hotel booking by email.']}]},
+{w:'acknowledge',ipa:'/əkˈnɒlɪdʒ/',s:[{p:'verb',d:'to accept that something is true',vn:'thừa nhận',ex:['She acknowledges that some tourists want to go before it’s too late.']},{p:'verb',d:'to tell somebody that you have received something they sent',vn:'xác nhận đã nhận',ex:['Please acknowledge receipt of this email.']},{p:'verb',d:'to show that you have noticed somebody, for example by smiling',vn:'chào hỏi, ra hiệu là đã thấy',ex:['She walked past without even acknowledging me.']}]},
+{w:'expedition',ipa:'/ˌekspəˈdɪʃn/',s:[{p:'noun',d:'an organized journey with a particular purpose, especially to find out about a place that is not well known',vn:'cuộc thám hiểm, chuyến viễn chinh',ex:['The company organizes expeditions to the Arctic and Antarctica.']},{p:'noun',d:'a short trip to do a particular activity',vn:'chuyến đi (ngắn, để làm gì đó)',ex:['We went on a shopping expedition in Hanoi.']}]},
+{w:'explode',ipa:'/ɪkˈspləʊd/',s:[{p:'verb',d:'to burst loudly and violently, causing damage',vn:'nổ',ex:['The bomb exploded in the street.']},{p:'verb',d:'to increase suddenly and very quickly in number or amount',vn:'tăng vọt, bùng nổ',ex:['In the same period that tourism has exploded, the poles have become less healthy.']},{p:'verb',d:'to suddenly show a strong emotion',vn:'bùng nổ cảm xúc',ex:['He exploded with anger.']}],note:'Noun: explosion. population explosion = bùng nổ dân số.'},
+{w:'symbol',ipa:'/ˈsɪmbl/',s:[{p:'noun',d:'a person, an object or an event that represents a more general idea',vn:'biểu tượng',ex:['The suffering polar bear has become a symbol of a warming world.']},{p:'noun',d:'a sign, number or letter that has a fixed meaning, especially in science or maths',vn:'ký hiệu',ex:['Fe is the chemical symbol for iron.']}],note:'Don’t confuse with cymbal (cái chũm chọe), which sounds the same!'}
+];
+
+const LIS=[
+{w:'exhibition',ipa:'/ˌeksɪˈbɪʃn/',s:[{p:'noun',d:'a collection of things, such as works of art or objects, that are shown to the public',vn:'cuộc triển lãm',ex:['The museum has a new exhibition about space.']},{p:'phrase',d:'make an exhibition of yourself: behave badly in public so people look at you',vn:'làm trò cười nơi công cộng',ex:['Stop shouting. You’re making an exhibition of yourself!']}],note:'The h is silent: ex-i-BI-tion.'},
+{w:'demonstration',ipa:'/ˌdemənˈstreɪʃn/',s:[{p:'noun',d:'an act of showing or explaining how something works or is done',vn:'sự trình diễn, minh họa',ex:['Watch fantastic demonstrations and experiments on stage.']},{p:'noun',d:'a public meeting or march where people show they are protesting against or supporting something',vn:'cuộc biểu tình',ex:['Thousands of people joined the demonstration.']}]},
+{w:'experiment',ipa:'/ɪkˈsperɪmənt/',s:[{p:'noun',d:'a scientific test to study what happens and to gain new knowledge',vn:'thí nghiệm',ex:['In one experiment, they fry an egg with liquid nitrogen.']},{p:'verb',d:'/ɪkˈsperɪment/ to try or test new ideas or methods',vn:'thử nghiệm',ex:['She likes to experiment with new recipes.']}]},
+{w:'witness',ipa:'/ˈwɪtnəs/',s:[{p:'verb',d:'to see something happen',vn:'chứng kiến',ex:['Witness the effects of global warming on plants and animals.']},{p:'noun',d:'a person who sees a crime or an accident happen, or who gives evidence in court',vn:'nhân chứng',ex:['The police are looking for witnesses to the accident.']}]},
+{w:'astronaut',ipa:'/ˈæstrənɔːt/',s:[{p:'noun',d:'a person whose job involves travelling and working in a spacecraft',vn:'phi hành gia',ex:['Learn how astronauts live in space.']}]},
+{w:'space station',ipa:'/ˈspeɪs steɪʃn/',s:[{p:'noun',d:'a large structure in space that astronauts use as a base',vn:'trạm vũ trụ',ex:['Take a trip to the International Space Station.']}]},
+{w:'liquid nitrogen',ipa:'/ˌlɪkwɪd ˈnaɪtrədʒən/',s:[{p:'noun',d:'nitrogen gas that has been made so cold that it becomes a liquid (about −196°C)',vn:'nitơ lỏng',ex:['The scientist froze a flower in liquid nitrogen.']}]},
+{w:'three-dimensional',ipa:'/ˌθriː daɪˈmenʃənl/',s:[{p:'adjective',d:'having length, width and height; (of a film or picture) seeming to have depth',vn:'ba chiều (3D)',ex:['The museum shows short three-dimensional films.','You need special glasses to watch 3-D films.']}],note:'Short form: 3-D /ˌθriː ˈdiː/.'},
+{w:'entrance',ipa:'/ˈentrəns/',s:[{p:'noun',d:'a door, gate or opening where you go into a place',vn:'lối vào, cổng vào',ex:['Pass through the gates to enter the museum.','Meet me at the main entrance.']},{p:'noun',d:'the right or opportunity to go into a place',vn:'quyền vào cửa',ex:['Entrance to the museum is free.']},{p:'verb',d:'/ɪnˈtrɑːns/ to make somebody feel great pleasure and wonder',vn:'làm mê mẩn',ex:['The children were entranced by the show.']}],note:'Stress change: noun ˈENtrance, verb enˈTRANCE.'},
+{w:'permit',ipa:'/ˈpɜːmɪt/',s:[{p:'noun',d:'an official document that gives you the right to do something',vn:'giấy phép',ex:['You need to buy a permit if you want to use a camera.']},{p:'verb',d:'/pəˈmɪt/ to allow somebody to do something',vn:'cho phép',ex:['Photography is not permitted in this room.']}],note:'Stress change: noun ˈPERmit, verb perˈMIT.'},
+{w:'secure',ipa:'/sɪˈkjʊə(r)/',s:[{p:'adjective',d:'safe; not likely to be lost, stolen or damaged',vn:'an toàn, chắc chắn',ex:['Keep your ticket somewhere secure.']},{p:'adjective',d:'feeling happy and confident, without worry',vn:'cảm thấy an tâm',ex:['Children need to feel secure at home.']},{p:'verb',d:'to get or achieve something, often with difficulty',vn:'giành được, đạt được',ex:['She secured a place at a good university.']}],note:'Noun: security (an ninh, sự an toàn).'},
+{w:'purchase',ipa:'/ˈpɜːtʃəs/',s:[{p:'verb',d:'(formal) to buy something',vn:'mua',ex:['Tickets can be purchased at the front desk.']},{p:'noun',d:'the act of buying something; something that you have bought',vn:'sự mua; món hàng đã mua',ex:['Keep the receipt for your purchase.']}],note:'Pronounced /ˈpɜːtʃəs/, not "pur-chase".'},
+{w:'belongings',ipa:'/bɪˈlɒŋɪŋz/',s:[{p:'noun (plural)',d:'the things that you own that can be moved',vn:'đồ đạc, tư trang cá nhân',ex:['Please look after your belongings at all times.']}],note:'Verb: belong to = là của ai. This bag belongs to me.'},
+{w:'wallet',ipa:'/ˈwɒlɪt/',s:[{p:'noun',d:'a small flat folding case for money and cards',vn:'cái ví',ex:['Look after your wallet and mobile phone.']}],note:'purse /pɜːs/ = ví (thường của nữ, BrE).'},
+{w:'re-creation',ipa:'/ˌriː kriˈeɪʃn/',s:[{p:'noun',d:'the act of making something from the past exist or seem to exist again',vn:'sự tái hiện, tái tạo',ex:['The film shows a re-creation of a new type of dinosaur.']}],note:'Different word: recreation /ˌrekriˈeɪʃn/ = leisure activities (giải trí). re- = again.'},
+{w:'journey',ipa:'/ˈdʒɜːni/',s:[{p:'noun',d:'an act of travelling from one place to another, especially when they are far apart',vn:'chuyến đi, hành trình',ex:['The film shows the first journey along the river Nile.','It’s a two-hour journey to the airport.']},{p:'verb',d:'(literary) to travel, especially a long distance',vn:'đi xa, du hành',ex:['They journeyed across the desert.']}],note:'journey = the travelling; trip = going somewhere and coming back; travel (verb or uncountable noun).'},
+{w:'desert',ipa:'/ˈdezət/',s:[{p:'noun',d:'a large area of land with very little water and very few plants',vn:'sa mạc',ex:['Take a trip across the desert and a dive in the Red Sea.']},{p:'verb',d:'/dɪˈzɜːt/ to leave a person or place without help or support',vn:'bỏ rơi, bỏ hoang',ex:['The village was deserted after the flood.']}],note:'Spelling trap: dessert /dɪˈzɜːt/ (double s) = sweet food after a meal (món tráng miệng).'},
+{w:'species',ipa:'/ˈspiːʃiːz/',s:[{p:'noun (plural: species)',d:'a group of animals or plants that are similar and can breed with each other',vn:'loài',ex:['Scientists have found a new species of dinosaur.','This species is in danger.']}],note:'Same form for singular and plural: one species, two species.'}
+];
+
+const COMP=['tourist destination','mass tourism','tourist trade','tourist season','tourism industry','tourist industry','tourist numbers','tourist attraction'];
+
+/* ---------- render vocab ---------- */
+function card(v){
+ const senses=v.s.map(s=>`<li><span class="pos">${esc(s.p)}</span><span class="def">${esc(s.d)}</span><span class="vn">${esc(s.vn)}</span><ul class="exs">${s.ex.map(e=>`<li><button class="say mini" data-t="${esc(e)}" aria-label="Listen to example">${SPK}</button><span>${esc(e)}</span></li>`).join('')}</ul></li>`).join('');
+ return `<article class="vc" data-k="${esc((v.w+' '+v.s.map(s=>s.vn+' '+s.d).join(' ')).toLowerCase())}">
+ <header><h4>${esc(v.w)}</h4>${v.q?`<span class="qtag">${esc(v.q)}</span>`:''}<button class="say" data-t="${esc(v.w)}" aria-label="Listen: ${esc(v.w)}">${SPK}</button><button class="say slow" data-t="${esc(v.w)}" data-r="0.5" aria-label="Listen slowly: ${esc(v.w)}">${SPK}slow</button></header>
+ <p class="ipa">${esc(v.ipa)}</p><ol class="senses">${senses}</ol>${v.note?`<div class="note">${esc(v.note)}</div>`:''}</article>`;
+}
+const fill=(id,arr)=>{document.getElementById(id).innerHTML=arr.map(card).join('')};
+fill('v-pre',PRE);fill('v-idiom',IDIOM);fill('v-post',POST);fill('v-lis',LIS);
+document.getElementById('compounds').innerHTML=COMP.map(c=>`<button class="say slow" data-t="${esc(c)}" style="height:44px">${SPK}${esc(c)}</button>`).join('');
+document.querySelectorAll('[data-t]:empty').forEach(b=>b.innerHTML=SPK);
+
+/* ---------- speech ---------- */
+const synth=window.speechSynthesis;let voices=[];
+function loadVoices(){try{voices=synth?synth.getVoices():[]}catch(e){voices=[]}
+ const lang=document.getElementById('accent').value;const v=pickVoice(lang);
+ document.getElementById('voiceInfo').textContent=!synth?'Audio is not supported in this browser.':v?('Voice: '+v.name):'';}
+function pickVoice(lang){const m=voices.filter(v=>v.lang&&v.lang.replace('_','-').toLowerCase().startsWith(lang.toLowerCase()));
+ return m.find(v=>/google|natural|premium|enhanced|daniel|serena|samantha/i.test(v.name))||m[0]||voices.find(v=>/^en/i.test(v.lang))||null}
+if(synth){loadVoices();try{synth.addEventListener('voiceschanged',loadVoices)}catch(e){}}
+document.getElementById('accent').addEventListener('change',loadVoices);
+let lastBtn=null;
+function speak(text,rate,btn){
+ if(!synth){return}
+ try{synth.cancel();const u=new SpeechSynthesisUtterance(text);const lang=document.getElementById('accent').value;u.lang=lang;const v=pickVoice(lang);if(v)u.voice=v;
+  u.rate=rate||parseFloat(document.getElementById('speed').value);
+  if(lastBtn)lastBtn.classList.remove('on');if(btn){btn.classList.add('on');lastBtn=btn}
+  u.onend=u.onerror=()=>{if(btn)btn.classList.remove('on')};synth.speak(u)}catch(e){}
+}
+
+/* ---------- score ---------- */
+const S={};const NAMES={'ex-warm':'Warm-up matching','ex-pre':'Pre-reading words','mcq-scan':'Scanning race','tx-sum':'Reading Q1–7','lt-match':'Reading Q8–12','ex-para':'Paraphrase','ex-fig':'Language for figures','ex-tt':'Tourism or tourist? A','jd-err':'Tourism or tourist? B','ex-type':'Listening: types of information','tx-lis':'Listening Q1–10','ex-syn':'Listening: similar meanings'};
+function setScore(id,g,t){S[id]=[g,t];let G=0,T=0;for(const k in S){G+=S[k][0];T+=S[k][1]}
+ document.getElementById('score').textContent=`Score ${G} / ${T}`;renderBoard()}
+function renderBoard(){document.getElementById('board').innerHTML=Object.keys(NAMES).map(k=>`<div>${esc(NAMES[k])}<b>${S[k]?S[k][0]+' / '+S[k][1]:'not done'}</b></div>`).join('')}
+renderBoard();
+
+/* ---------- select exercises ---------- */
+const shuffle=a=>{const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const SEL={
+ 'ex-warm':{opts:['a sightseeing','b backpacking','c a safari','d skiing','e shopping','f an Arctic cruise'],keep:true,items:[
+  {t:'Photo 1: two people racing down a steep, snowy mountain → ___',a:'d skiing'},
+  {t:'Photo 2: walkers with rucksacks on an old stone path between green mountains → ___',a:'b backpacking'},
+  {t:'Photo 3: a busy street with market stalls and shop signs in Chinese → ___',a:'e shopping'},
+  {t:'Photo 4: a giraffe next to an open jeep full of tourists → ___',a:'c a safari'},
+  {t:'Photo 5: a grand white church with green domes in an old city square → ___',a:'a sightseeing'},
+  {t:'Photo 6: tourists in red jackets on a ship among ice and snowy mountains → ___',a:'f an Arctic cruise'}]},
+ 'ex-pre':{opts:['inhospitable','passengers','fragile','downturn','annual','ashore','deteriorated','regulations','marine','leisure'],items:[
+  {t:'The desert is an ___ place: it is very hot in the day, freezing at night and there is no water.',a:'inhospitable'},
+  {t:'More than 800 ___ were on board the cruise ship.',a:'passengers'},
+  {t:'Please carry the box carefully. The glass inside is ___.',a:'fragile'},
+  {t:'Many families had less money during the economic ___.',a:'downturn'},
+  {t:'Our school holds an ___ sports day every June.',a:'annual'},
+  {t:'After two weeks at sea, the sailors were happy to go ___.',a:'ashore'},
+  {t:'The weather ___ quickly, so we cancelled the boat trip.',a:'deteriorated'},
+  {t:'There are strict safety ___ for ships in Antarctic waters.',a:'regulations'},
+  {t:'Divers love the colourful ___ life around Phu Quoc.',a:'marine'},
+  {t:'Reading and gardening are her favourite ___ activities.',a:'leisure'}]},
+ 'ex-para':{opts:['do it now','risks','effects','climate change','go for a second time','quickly going'],items:[
+  {t:'not delay → ___',a:'do it now'},{t:'dangers → ___',a:'risks'},{t:'impacts → ___',a:'effects'},
+  {t:'global warming → ___',a:'climate change'},{t:'make more than one trip → ___',a:'go for a second time'},{t:'hurrying → ___',a:'quickly going'}]},
+ 'ex-fig':{opts:['by','than','as','from','Over','fell','doubled','drop'],items:[
+  {t:'Visitor numbers rose ___ 20 percent last year.',a:'by'},
+  {t:'More ___ two million people visited the island.',a:'than'},
+  {t:'The ferry can carry ___ many as 300 passengers.',a:'as'},
+  {t:'Ticket prices increased ___ $50 to $80.',a:'from'},
+  {t:'___ 1,000 people came to the festival: 1,050, in fact.',a:'Over'},
+  {t:'Sales went down: they ___ by 10 percent after the storm.',a:'fell'},
+  {t:'Visitor numbers ___: from 400 in 2020 to 800 in 2024.',a:'doubled'},
+  {t:'Fewer people came. The museum saw a ___ of 15 percent in visitors.',a:'drop'}]},
+ 'ex-tt':{opts:['tourism','tourist','tourists'],keep:true,items:[
+  {t:'___ is one of the biggest industries in Da Nang.',a:'tourism'},
+  {t:'Thousands of ___ visit Ha Long Bay every summer.',a:'tourists'},
+  {t:'Hoi An is a very popular ___ destination.',a:'tourist'},
+  {t:'The government wants to earn more money from ___.',a:'tourism'},
+  {t:'A ___ asked me how to get to the museum.',a:'tourist'},
+  {t:'Mass ___ can damage beaches and coral reefs.',a:'tourism'},
+  {t:'Hotel prices go up during the ___ season.',a:'tourist'},
+  {t:'The ___ industry creates many jobs for young people.',a:['tourism','tourist'],why:'Both are correct here: tourism industry and tourist industry.'}]},
+ 'ex-type':{opts:['a noun: something you own','a noun: a type of entrance','a noun: something you buy','a number of minutes','a noun that goes with "along"','an adjective that describes "ocean"','a time','an adjective that describes a type of dinosaur','a noun: a place'],items:[
+  {t:'Gap 1 → ___',a:'a noun: something you own'},{t:'Gap 2 → ___',a:'a noun: a type of entrance'},{t:'Gap 3 → ___',a:'a noun: something you buy'},
+  {t:'Gap 4 → ___',a:'a noun: something you own'},{t:'Gap 5 → ___',a:'a number of minutes'},{t:'Gap 6 → ___',a:'a noun that goes with "along"'},
+  {t:'Gap 7 → ___',a:'an adjective that describes "ocean"'},{t:'Gap 8 → ___',a:'a time'},{t:'Gap 9 → ___',a:'an adjective that describes a type of dinosaur'},{t:'Gap 10 → ___',a:'a noun: a place'}]},
+ 'ex-syn':{opts:['put','secure','come back','go','purchase','take photographs',"don't lose",'get to','early'],items:[
+  {t:'keep → ___',a:'put'},{t:'safe → ___',a:'secure'},{t:'enter → ___',a:'come back'},{t:'leave → ___',a:'go'},{t:'buy → ___',a:'purchase'},
+  {t:'use a camera → ___',a:'take photographs'},{t:'look after → ___',a:"don't lose"},{t:'arrive at → ___',a:'get to'},{t:'before the start → ___',a:'early'}]}
+};
+function renderSel(id){const x=SEL[id];const el=document.getElementById(id);
+ el.innerHTML=x.items.map((it,i)=>{const o=(x.keep?x.opts:shuffle(x.opts)).map(v=>`<option>${esc(v)}</option>`).join('');
+  const sel=`<select data-i="${i}" aria-label="Answer ${i+1}"><option value="">choose…</option>${o}</select>`;
+  return `<li><span class="num">${i+1}</span><span>${esc(it.t).replace('___',sel)}</span><span class="fix"></span></li>`}).join('');}
+Object.keys(SEL).forEach(renderSel);
+function checkSel(id,show){const x=SEL[id];let g=0;
+ document.querySelectorAll('#'+id+' li').forEach((li,i)=>{const it=x.items[i];const s=li.querySelector('select');const acc=[].concat(it.a);
+  if(show&&!acc.includes(s.value))s.value=acc[0];
+  const ok=acc.includes(s.value);if(ok)g++;li.classList.toggle('ok',ok);li.classList.toggle('no',!ok);
+  li.querySelector('.fix').textContent=ok?(it.why||''):(s.value?'Answer: '+acc.join(' / '):'Answer: '+acc.join(' / '))+(it.why&&!ok?' · '+it.why:'');});
+ if(!show){setScore(id,g,x.items.length);document.getElementById(id+'-res').innerHTML=`<span class="${g===x.items.length?'good':''}">${g} / ${x.items.length} correct</span>`}}
+
+/* ---------- typed answers ---------- */
+const norm=s=>s.toLowerCase().replace(/per\s*cent/g,'percent').replace(/(\d)\s*%/g,'$1 percent').replace(/^the\s+/,'').replace(/[.,!?]+$/,'').replace(/\s+/g,' ').trim();
+const TX={
+ 'tx-sum':[
+  {h:'a time period',a:['19th century','nineteenth century'],why:'Paragraph 2: Arctic tourism has existed since this century.'},
+  {h:'a number',a:['1.5 million','1,500,000','1500000'],why:'Paragraph 2: numbers grew from about one million to more than this today. "over" = "more than".'},
+  {h:'a country',a:['Greenland'],why:'Paragraph 3: the most rapid growth (250 percent more cruise ships). Not Norway or Iceland!'},
+  {h:'a time / season of the year',a:['summer','summer season'],why:'Paragraph 2: climate change makes the summer season longer. "lasts longer" = "lengthening".'},
+  {h:'a percentage or number',a:['17 percent'],why:'Paragraph 4: last season saw a drop of this amount. Careful: 20.6 and 760 percent are traps.'},
+  {h:'a means of transport (plural)',a:['helicopters'],why:'Paragraph 4: "small planes" = light aircraft. "all-terrain vehicles" is three words, so it’s too long.',warn:{helicopter:'Almost! "small planes and ___" needs a plural noun.'}},
+  {h:'a number',a:['800','eight hundred'],why:'Paragraph 4: large ships can carry up to this number. 500 and 100 are about landing rules, not ship size.'}],
+ 'tx-lis':[
+  {h:'noun: something you own',a:['ticket']},{h:'noun: a type of entrance',a:['grey gates','gray gates']},{h:'noun: something you buy',a:['permit']},
+  {h:'noun: something you own',a:['wallet']},{h:'number of minutes',a:['5 minutes','five minutes']},
+  {h:'noun that goes with "along"',a:['journey']},{h:'adjective + Ocean',a:['Wild']},{h:'a time',a:['1.45 p.m.'],rx:/^(1[.:]45|13[.:]45)\s*(p\.?\s*m\.?)?$/},
+  {h:'adjective: a type of dinosaur',a:['new']},{h:'noun: a place',a:['desert'],warn:{dessert:'Spelling! "dessert" is sweet food. The place is "desert" (one s).'}}]
+};
+function renderTx(id){document.getElementById(id).innerHTML=TX[id].map((q,i)=>`<li><span class="num">${i+1}</span><input class="typed" data-i="${i}" autocomplete="off" spellcheck="false" aria-label="Answer ${i+1}"><span class="chip">${esc(q.h)}</span><span class="fix"></span></li>`).join('')}
+renderTx('tx-sum');renderTx('tx-lis');
+function tooLong(v){const w=v.trim().split(/\s+/).filter(t=>t&&!/^[\d.,:%]+$/.test(t)&&!/^(a\.?m\.?|p\.?m\.?)$/i.test(t));return w.length>2}
+function checkTx(id,show){let g=0;document.querySelectorAll('#'+id+' li').forEach((li,i)=>{const q=TX[id][i];const inp=li.querySelector('input');
+ if(show){inp.value=q.a[0]}const v=norm(inp.value);
+ const ok=v!==''&&(q.a.map(norm).includes(v)||(q.rx&&q.rx.test(v)));if(ok)g++;
+ li.classList.toggle('ok',ok);li.classList.toggle('no',!ok);
+ let m='';if(!ok){m=(q.warn&&q.warn[v])?q.warn[v]+' ':'';if(inp.value&&tooLong(inp.value))m+='Too many words! ';m+='Answer: '+q.a[0]+'. '}
+ li.querySelector('.fix').textContent=m+(q.why||'')});
+ if(!show){setScore(id,g,TX[id].length);document.getElementById(id+'-res').textContent=`${g} / ${TX[id].length} correct`}}
+
+/* ---------- letter matching Q8-12 ---------- */
+const LT=[{n:8,k:'tourists believe / should not delay their trip',a:'D',why:'Prisca Campbell says there’s an element of "do it now".'},
+ {n:9,k:'dangers / travelling in Antarctica',a:'B',why:'Rod Downie says tourism in Antarctica has its risks, and there is no coastguard rescue service.'},
+ {n:10,k:'famous people / look at the impacts of global warming',a:'C',why:'Frigg Jørgensen says Hillary Clinton and other big names went to Svalbard to see the effects of climate change.'},
+ {n:11,k:'some tourists / more than one trip',a:'A',why:'Louisa Richardson says about 25 percent of people go to the polar regions for a second time.'},
+ {n:12,k:'no evidence / visitors hurrying',a:'C',why:'Frigg Jørgensen says no surveys confirm that people are quickly going to see the poles.'}];
+const LTs={};
+document.getElementById('lt-match').innerHTML=LT.map((q,i)=>`<li><span class="num">${q.n}</span><span class="lt" data-i="${i}">${['A','B','C','D'].map(l=>`<button data-l="${l}" aria-pressed="false" aria-label="Question ${q.n}: ${l}">${l}</button>`).join('')}</span><span class="fix"></span></li>`).join('');
+document.getElementById('lt-match').addEventListener('click',e=>{const b=e.target.closest('.lt button');if(!b||b.disabled||isDone('reading-tasks'))return;const box=b.parentElement;const i=+box.dataset.i;
+ LTf[i]=b.dataset.l;box.querySelectorAll('button').forEach(x=>{x.classList.toggle('sel',x===b);x.setAttribute('aria-pressed',x===b)})});
+function revealLT(){let g=0;document.querySelectorAll('#lt-match li').forEach((li,i)=>{const q=LT[i],f=LTf[i];const ok=f===q.a;g+=ok;
+ li.querySelectorAll('button').forEach(x=>{x.disabled=true;x.classList.remove('sel','ok','no');if(x.dataset.l===q.a)x.classList.add('ok');else if(x.dataset.l===f)x.classList.add('no')});
+ li.classList.toggle('ok',ok);li.classList.toggle('no',!ok);li.querySelector('.fix').textContent=(f?'':'No answer. ')+'Answer: '+q.a+'. Key idea: '+q.k+'. '+q.why});
+ setScore('lt-match',g,LT.length);document.getElementById('lt-match-res').textContent=g+' / '+LT.length+' correct'}
+
+/* ---------- MCQ scanning race ---------- */
+const MCQ=[{q:'370,000',o:['visitors to Alaska last year','cruise passengers who visited Norway in 2007','people who visit the Arctic today'],a:1},
+ {q:'17 percent',o:['Iceland’s annual growth rate','the rise in land-based tourism in Antarctica','the fall in visitors to the Antarctic last season'],a:2},
+ {q:'100',o:['the maximum number of passengers who can go ashore at one time','the number of tourists for every guide','the number of ships allowed each year'],a:0},
+ {q:'7,000',o:['the number of passengers on the biggest ship','the number of people Quark Expeditions takes to the poles every year','the number of tourists who return for a second time'],a:1},
+ {q:'28',o:['the number of member nations at the Antarctic Treaty meeting','the number of years of data in the survey','the percentage of visitors who go back'],a:0}];
+const MQ={};
+document.getElementById('mcq-scan').innerHTML=MCQ.map((m,i)=>`<div class="mcq"><p>${i+1}. ${esc(m.q)}</p><div class="opts" data-i="${i}">${m.o.map((o,j)=>`<button data-j="${j}">${esc(o)}</button>`).join('')}</div></div>`).join('');
+document.getElementById('mcq-scan').addEventListener('click',e=>{const b=e.target.closest('.opts button');if(!b)return;const i=+b.parentElement.dataset.i;const ok=+b.dataset.j===MCQ[i].a;
+ if(!(i in MQ)){MQ[i]=ok?1:0;MQf[i]=+b.dataset.j}b.classList.add(ok?'ok':'no');setScore('mcq-scan',Object.values(MQ).reduce((s,v)=>s+v,0),MCQ.length)});
+
+/* ---------- correct / wrong judge ---------- */
+const JD=[{t:'Many tourism come to Sa Pa in winter.',ok:false,fix:'Many tourists come to Sa Pa in winter.'},
+ {t:'Tourism brings a lot of money to my country.',ok:true,fix:'Correct: tourism is uncountable, so "brings" is singular.'},
+ {t:'The tourisms are damaging the old town.',ok:false,fix:'The tourists are damaging the old town. / Tourism is damaging the old town.'},
+ {t:'There are too many tourist in the city centre.',ok:false,fix:'There are too many tourists in the city centre.'},
+ {t:'Hue is a famous tourist destination.',ok:true,fix:'Correct: tourist destination is a compound noun.'},
+ {t:'The number of tourism has increased.',ok:false,fix:'The number of tourists has increased. / The amount of tourism has increased.'},
+ {t:'The tourist industry is growing fast.',ok:true,fix:'Correct: tourist industry and tourism industry are both fine.'},
+ {t:'Mass tourists can harm the environment.',ok:false,fix:'Mass tourism can harm the environment.'}];
+const JS={};
+document.getElementById('jd-err').innerHTML=JD.map((j,i)=>`<li><span class="num">${i+1}</span><span style="flex:1 1 240px">${esc(j.t)}</span><span class="lt" data-i="${i}"><button data-v="1" style="width:auto;padding:0 14px">Correct</button><button data-v="0" style="width:auto;padding:0 14px">Wrong</button></span><span class="fix"></span></li>`).join('');
+document.getElementById('jd-err').addEventListener('click',e=>{const b=e.target.closest('.lt button');if(!b)return;const i=+b.parentElement.dataset.i;const j=JD[i];const li=b.closest('li');
+ const ok=(b.dataset.v==='1')===j.ok;if(!(i in JS)){JS[i]=ok?1:0;JSf[i]=b.dataset.v==='1'}
+ b.parentElement.querySelectorAll('button').forEach(x=>x.classList.remove('ok','no'));b.classList.add(ok?'ok':'no');
+ li.classList.toggle('ok',ok);li.classList.toggle('no',!ok);li.querySelector('.fix').textContent=(ok?'Yes! ':'Look again. ')+j.fix;
+ const g=Object.values(JS).reduce((s,v)=>s+v,0);setScore('jd-err',g,JD.length);document.getElementById('jd-err-res').textContent=`First-try score: ${g} / ${JD.length}`});
+
+/* ---------- timers ---------- */
+function timer(btnId,outId,secs){let t=null;const b=document.getElementById(btnId),o=document.getElementById(outId);const label=b.textContent;
+ const show=s=>o.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+ b.addEventListener('click',()=>{if(t){clearInterval(t);t=null;show(secs);b.textContent=label;o.style.background='';return}
+  let s=secs;show(s);b.textContent='Stop and reset';t=setInterval(()=>{s--;show(s);if(s<=0){clearInterval(t);t=null;b.textContent=label;o.textContent="Time's up!";o.style.background='var(--red)'}},1000)})}
+timer('skimBtn','skimT',180);timer('scanBtn','scanT',120);
+
+/* ---------- speaker picker ---------- */
+const ta=document.getElementById('names');let saved='';try{saved=localStorage.getItem('ielts-tourism-names')||''}catch(e){}
+ta.value=saved||'Student 1\nStudent 2\nStudent 3\nStudent 4\nStudent 5\nStudent 6';
+let used=[];ta.addEventListener('input',()=>{try{localStorage.setItem('ielts-tourism-names',ta.value)}catch(e){}used=[]});
+document.getElementById('pickBtn').addEventListener('click',()=>{const all=ta.value.split('\n').map(s=>s.trim()).filter(Boolean);if(!all.length)return;
+ let left=all.filter(n=>!used.includes(n));if(!left.length){used=[];left=all}const n=left[Math.floor(Math.random()*left.length)];used.push(n);
+ document.getElementById('pickName').textContent=n});
+document.getElementById('pickReset').addEventListener('click',()=>{used=[];document.getElementById('pickName').textContent='Ready?'});
+
+/* ---------- global events ---------- */
+document.addEventListener('click',e=>{
+ const s=e.target.closest('.say');if(s){speak(s.dataset.t,s.dataset.r?parseFloat(s.dataset.r):0,s);return}
+ const c=e.target.closest('[data-check]');if(c){checkSel(c.dataset.check,false);return}
+ const sh=e.target.closest('[data-show]');if(sh){REV[sh.dataset.show]=true;checkSel(sh.dataset.show,true);return}
+ const tc=e.target.closest('[data-tcheck]');if(tc){checkTx(tc.dataset.tcheck,false);return}
+ const ts=e.target.closest('[data-tshow]');if(ts){REV[ts.dataset.tshow]=true;checkTx(ts.dataset.tshow,true);return}
+ const tg=e.target.closest('[data-toggle]');if(tg){const cls=tg.dataset.toggle;const on=!document.body.classList.contains(cls);document.body.classList.toggle(cls,on);
+  document.querySelectorAll(`[data-toggle="${cls}"]`).forEach(b=>b.setAttribute('aria-pressed',on));document.querySelectorAll('.peek').forEach(x=>x.classList.remove('peek'));return}
+ const p=e.target.closest('.novn .vn, .nodef .def');if(p){p.classList.toggle('peek')}
+});
+document.querySelectorAll('[data-filter]').forEach(inp=>inp.addEventListener('input',()=>{const q=inp.value.trim().toLowerCase();
+ document.querySelectorAll('#'+inp.dataset.filter+' .vc').forEach(c=>c.style.display=!q||c.dataset.k.includes(q)?'':'none')}));
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList&&e.target.classList.contains('typed')){const id=e.target.closest('ul').id;if(isDone(id==='tx-sum'?'reading-tasks':'listening'))checkTx(id,false)}});
+
+document.getElementById('copyExit').addEventListener('click',async()=>{const t=['New word: '+document.getElementById('e1').value,'IELTS tip: '+document.getElementById('e2').value,'Tourism / tourist: '+document.getElementById('e3').value,document.getElementById('score').textContent].join('\n');
+ const r=document.getElementById('copyRes');try{await navigator.clipboard.writeText(t);r.textContent='Copied! Paste it in the Teams chat.'}catch(err){r.textContent='Copy is blocked here. Please select the text and copy it yourself.'}});
+document.getElementById('resetAll').addEventListener('click',()=>{for(const k in S)delete S[k];for(const o of [LTs,MQ,JS,LTf,MQf,JSf,REV])for(const k in o)delete o[k];
+ Object.keys(SEL).forEach(renderSel);renderTx('tx-sum');renderTx('tx-lis');
+ document.querySelectorAll('.lt button,.opts button').forEach(b=>{b.classList.remove('ok','no','sel');b.disabled=false;b.setAttribute('aria-pressed','false')});
+ document.querySelectorAll('#lt-match li,#jd-err li').forEach(li=>{li.classList.remove('ok','no');li.querySelector('.fix').textContent=''});
+ document.querySelectorAll('.res').forEach(r=>r.textContent='');document.getElementById('score').textContent='Score 0 / 0';renderBoard();applyLocks()});
+
+/* ---------- submit to teacher (FormSubmit) ---------- */
+const EMAIL='maibuingoc.662@gmail.com';
+const PARTS={
+ 'warm-up':{l:'Part 1 Warm-up',ex:['ex-warm'],tx:['w-enjoy']},
+ 'pre-reading':{l:'Part 2 Pre-reading vocabulary',ex:['ex-pre']},
+ 'reading-skills':{l:'Part 3 Reading skills',ex:['mcq-scan']},
+ 'reading-tasks':{l:'Part 4 Reading Q1–12',ex:['tx-sum','lt-match']},
+ 'post-reading':{l:'Part 5 Post-reading',ex:['ex-para','ex-fig'],tx:['w-discuss']},
+ 'tourism-tourist':{l:'Part 6 Tourism or tourist?',ex:['ex-tt','jd-err']},
+ 'listening':{l:'Part 7 Listening',ex:['ex-type','tx-lis','ex-syn']},
+ 'wrap-up':{l:'Part 8 Exit ticket',tx:['e1','e2','e3']}};
+const who=document.getElementById('who');try{who.value=localStorage.getItem('ielts-student-name')||''}catch(e){}
+who.addEventListener('input',()=>{try{localStorage.setItem('ielts-student-name',who.value)}catch(e){}});
+const mark=(ok,ans)=>ok?'  ✓':'  ✗ (correct: '+ans+')';
+function collect(id){const out=[];let g=0,t=0;const nm=NAMES[id];
+ if(SEL[id]){document.querySelectorAll('#'+id+' select').forEach((s,i)=>{const acc=[].concat(SEL[id].items[i].a);const ok=acc.includes(s.value);g+=ok;t++;out.push([nm+' #'+(i+1),(s.value||'(blank)')+mark(ok,acc.join(' / '))])})}
+ else if(TX[id]){document.querySelectorAll('#'+id+' input').forEach((inp,i)=>{const q=TX[id][i];const v=norm(inp.value);const ok=v!==''&&(q.a.map(norm).includes(v)||!!(q.rx&&q.rx.test(v)));g+=ok;t++;out.push([nm+' Q'+(i+1),(inp.value.trim()||'(blank)')+mark(ok,q.a[0])])})}
+ else if(id==='lt-match'){LT.forEach((q,i)=>{const f=LTf[i];const ok=f===q.a;g+=ok;t++;out.push([nm+' Q'+q.n,(f||'(blank)')+mark(ok,q.a)])})}
+ else if(id==='mcq-scan'){MCQ.forEach((m,i)=>{const f=MQf[i];const ok=f===m.a;g+=ok;t++;out.push([nm+': '+m.q,(f===undefined?'(blank)':m.o[f])+mark(ok,m.o[m.a])])})}
+ else if(id==='jd-err'){JD.forEach((j,i)=>{const f=JSf[i];const ok=f===j.ok;g+=ok;t++;out.push([nm+' #'+(i+1),j.t+' → '+(f===undefined?'(blank)':f?'Correct':'Wrong')+mark(ok,j.ok?'Correct':'Wrong')])})}
+ return{out,g,t}}
+async function send(keys,st,btn){
+ const name=who.value.trim();if(!name){st.textContent='Please type your name at the top of the page first.';who.focus();return}
+ let blanks=0;keys.forEach(k=>{const L=LOCKS[k];if(!L||DONE.has(k))return;L.tx.forEach(id=>document.querySelectorAll('#'+id+' input').forEach(x=>{if(!x.value.trim())blanks++}));L.sel.forEach(id=>document.querySelectorAll('#'+id+' select').forEach(x=>{if(!x.value)blanks++}));if(L.lt)blanks+=LT.filter((q,i)=>!LTf[i]).length});
+ if(blanks&&btn.dataset.warned!=='1'){btn.dataset.warned='1';st.textContent='You left '+blanks+' answer'+(blanks>1?'s':'')+' blank. You can only submit once. Click again to submit anyway.';return}
+ const data={_subject:'IELTS Tourism lesson · '+(keys.length>1?'All parts':PARTS[keys[0]].l)+' · '+name,_template:'table',_captcha:'false',Name:name,Part:keys.map(k=>PARTS[k].l).join(', '),Sent:new Date().toLocaleString('en-GB')};
+ let G=0,T=0;const rev=[];
+ keys.forEach(k=>{const P=PARTS[k];(P.ex||[]).forEach(id=>{const c=collect(id);G+=c.g;T+=c.t;if(REV[id])rev.push(NAMES[id]);c.out.forEach(([a,b])=>data[a]=b)});
+  (P.tx||[]).forEach(id=>{const lb=document.querySelector('label[for="'+id+'"]');data[lb?lb.textContent.replace(/:$/,'').trim():id]=document.getElementById(id).value.trim()||'(blank)'})});
+ if(T)data.Score=G+' / '+T;data['Used "Show answers"']=rev.length?rev.join(', '):'No';
+ st.textContent='Sending…';btn.disabled=true;
+ try{const r=await fetch('https://formsubmit.co/ajax/'+EMAIL,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+  const j=await r.json().catch(()=>({}));if(r.ok&&String(j.success)==='true'){const un=keys.filter(k=>LOCKS[k]&&!DONE.has(k));st.textContent='Sent! ✓ Your teacher has your answers'+(T?' (score '+G+' / '+T+').':'.')+(un.length?' The answers are now unlocked.':'');un.forEach(markDone)}else throw new Error(j.message||('error '+r.status))}
+ catch(err){st.textContent='Could not send ('+(err&&err.message?err.message:'network error')+'). ';const c=document.createElement('button');c.className='btn';c.textContent='Copy my answers';
+  c.addEventListener('click',async()=>{const txt=Object.entries(data).filter(([k])=>k[0]!=='_').map(([k,v])=>k+': '+v).join('\n');try{await navigator.clipboard.writeText(txt);c.textContent='Copied: paste it in the Teams chat'}catch(e){c.textContent='Copy blocked'}});st.appendChild(c)}
+ finally{if(!(keys.length===1&&DONE.has(keys[0])))btn.disabled=false}}
+document.addEventListener('click',e=>{const b=e.target.closest('.send-btn');if(!b)return;const box=b.closest('.send');const k=box.dataset.part;send(k==='all'?Object.keys(PARTS):[k],box.querySelector('.send-st'),b)});
+
+/* ---------- highlighter for correction ---------- */
+const HL={
+ reading:{ev:[['Q1','19th century'],['Q2','1.5 million'],['Q3','Greenland'],['Q4','summer season'],['Q5','17 percent'],['Q6','helicopters'],['Q7','up to 800'],['Q8','do it now'],['Q9','not without its risks'],['Q10','Hillary Clinton'],['Q11','25 percent'],['Q12','no surveys confirm']]},
+ s13:{ev:[['Q1','put the ticket'],['Q2','grey gates'],['Q3','purchase a permit'],['Q4','wallet'],['Q5','five minutes']],
+  pa:[['keep','put'],['safe','secure'],['enter','come back'],['buy','purchase'],['use a camera','take photographs'],['look after',"don't lose"],['arrive at','get to'],['before the start','early']]},
+ s14:{ev:[['Q6','journey'],['Q7','Wild Ocean'],['Q8','1.45'],['Q9','new species'],['Q10','desert']]},
+ qsum:{},qmatch:{},qlis:{}};
+const lsGet=k=>{try{return localStorage.getItem('ielts-tourism-src-'+k)||''}catch(e){return ''}};
+const TXT={};
+const srcText=k=>lsGet(k).trim()||((document.getElementById('src-'+k)||{}).textContent||'').trim()||(TXT[k]||'');
+function parseTexts(raw){const L=raw.replace(/\r/g,'').split('\n');const n=s=>s.replace(/[\u2013\u2014]/g,'-').trim();
+ const find=(re,from)=>{for(let i=from||0;i<L.length;i++)if(re.test(n(L[i])))return i;return -1};
+ const cut=(sRe,eRe)=>{const s=find(sRe);if(s<0)return '';let e=eRe?find(eRe,s+1):-1;if(e<0)e=L.length;return L.slice(s+1,e).join('\n').trim()};
+ const o={reading:cut(/^#+\s*here today/i,/^\*\*5\*\*/),qsum:cut(/^#+\s*questions 1-7\b/i,/^#+\s*here today/i),qmatch:cut(/^#+\s*questions 8-12\b/i,/^\*\*7\*\*/),
+  s13:cut(/^#+\s*(cd\s*2\s*)?track\s*13\b/i,/^#+\s*(cd\s*2\s*)?track\s*14\b/i),s14:cut(/^#+\s*(cd\s*2\s*)?track\s*14\b/i,null)};
+ const a=cut(/^#+\s*questions 1-5\b/i,/^\*\*3\*\*/),b=cut(/^#+\s*questions 6-10\b/i,/^\*\*6\*\*/);
+ o.qlis=(a?'### Questions 1\u20135\n\n'+a:'')+(b?'\n\n### Questions 6\u201310\n\n'+b:'');
+ for(const k in o)if(!o[k])delete o[k];return o}
+function inline(el,s){s.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/).forEach(part=>{if(!part)return;let node;
+ if(/^\*\*[^*]+\*\*$/.test(part)){node=document.createElement('b');node.textContent=part.slice(2,-2)}
+ else if(/^\*[^*]+\*$/.test(part)){node=document.createElement('i');node.textContent=part.slice(1,-1)}
+ else node=document.createTextNode(part);el.appendChild(node)})}
+function renderMd(box,md){let para=[],rows=[];
+ const flushP=()=>{if(para.length){const el=document.createElement('p');inline(el,para.join(' '));box.appendChild(el);para=[]}};
+ const flushT=()=>{if(rows.length){const t=document.createElement('table');rows.forEach(r=>{const tr=t.insertRow();r.forEach(c=>inline(tr.insertCell(),c))});box.appendChild(t);rows=[]}};
+ md.split('\n').forEach(raw=>{const l=raw.trim();
+  if(l.startsWith('|')){flushP();if(!/^\|[\s|:-]+\|$/.test(l))rows.push(l.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()));return}
+  flushT();if(!l){flushP();return}
+  const hm=l.match(/^#{1,6}\s+(.*)$/);if(hm){flushP();const el=document.createElement('p');el.className='md-h';inline(el,hm[1]);box.appendChild(el);return}
+  if(/^([-*]\s|\d+[.)]\s)/.test(l)){flushP();const el=document.createElement('p');el.className='md-li';inline(el,l.replace(/^[-*]\s/,'\u2022 '));box.appendChild(el);return}
+  para.push(l)});
+ flushP();flushT()}
+function renderText(p){const k=p.dataset.src,box=p.querySelector('.hl-text'),t=srcText(k);box.textContent='';
+ if(!t){box.innerHTML='<p class="hl-empty"></p><p class="hl-empty" style="font-size:14px">Teacher: click <b>Paste / edit text</b>, or add the text inside the HTML file.</p>';box.firstChild.textContent=p.dataset.empty||'No text yet.';return}
+ renderMd(box,t)}
+document.querySelectorAll('.hlp').forEach(p=>{const k=p.dataset.src;
+ p.innerHTML=`<h4>${esc(p.dataset.title||'')}</h4><div class="hl-bar"><button class="pen y" data-pen="y" aria-pressed="false" aria-label="Yellow pen"></button><button class="pen g" data-pen="g" aria-pressed="false" aria-label="Green pen"></button><button class="pen p" data-pen="p" aria-pressed="false" aria-label="Pink pen"></button><button data-pen="x" aria-pressed="false">Eraser</button>${HL[k].ev?'<button data-ev>Show answer locations</button>':''}${HL[k].pa?'<button data-pa>Show paraphrases</button>':''}<button data-clear>Clear highlights</button><button data-size="-1" aria-label="Smaller text">A−</button><button data-size="1" aria-label="Bigger text">A+</button><button data-edit>Paste / edit text</button></div><p class="hl-st"></p><div class="hl-text"></div><div class="hl-edit" hidden><textarea aria-label="Text"></textarea><div class="btns"><button class="btn" data-save>Save text</button><button class="btn ghost" data-cancel>Cancel</button></div></div>`;
+ renderText(p)});
+function unwrap(m){const par=m.parentNode;while(m.firstChild)par.insertBefore(m.firstChild,m);par.removeChild(m);par.normalize()}
+function wrapRange(r,cls,root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const ns=[];let n;while(n=w.nextNode()){if(r.intersectsNode(n))ns.push(n)}
+ ns.forEach(n=>{let s=n===r.startContainer?r.startOffset:0,e=n===r.endContainer?r.endOffset:n.length;if(s>=e||!n.data.slice(s,e).trim())return;let t=n;if(s>0)t=t.splitText(s);if(e-s<t.length)t.splitText(e-s);
+  const m=document.createElement('mark');m.className=cls;t.parentNode.insertBefore(m,t);m.appendChild(t)})}
+const fold=s=>s.replace(/[’‘]/g,"'").toLowerCase();
+function findMark(root,ph,cls,label){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const f=fold(ph);let n;
+ while(n=w.nextNode()){const re=new RegExp('(^|[^a-z0-9])'+f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![a-z0-9])');const m0=re.exec(fold(n.data));if(m0){const i=m0.index+m0[1].length;let t=n;if(i>0)t=t.splitText(i);t.splitText(f.length);const m=document.createElement('mark');m.className=cls;m.dataset.q=label;t.parentNode.insertBefore(m,t);m.appendChild(t);return true}}return false}
+function toggleMarks(p,cls,list){const box=p.querySelector('.hl-text'),on=box.querySelectorAll('mark.'+cls);if(on.length){on.forEach(unwrap);return ''}
+ const miss=list.filter(([q,ph])=>!findMark(box,ph,cls,q)).map(x=>x[0]);return miss.length?'Not found in this text: '+miss.join(', ')+'. Check the spelling in the text.':''}
+document.addEventListener('click',e=>{const p=e.target.closest('.hlp');if(!p)return;const k=p.dataset.src,box=p.querySelector('.hl-text'),st=p.querySelector('.hl-st'),b=e.target.closest('button');
+ if(b&&b.dataset.pen){const on=p.dataset.pen!==b.dataset.pen;p.dataset.pen=on?b.dataset.pen:'';p.querySelectorAll('[data-pen]').forEach(x=>x.setAttribute('aria-pressed',on&&x===b));box.classList.toggle('erasing',on&&b.dataset.pen==='x');
+  st.textContent=on?(b.dataset.pen==='x'?'Eraser: click a highlight to remove it.':'Pen on: drag over words to highlight them.'):'';return}
+ if(b&&b.hasAttribute('data-ev')){st.textContent=toggleMarks(p,'ev',HL[k].ev);return}
+ if(b&&b.hasAttribute('data-pa')){st.textContent=toggleMarks(p,'pa',HL[k].pa);return}
+ if(b&&b.hasAttribute('data-clear')){box.querySelectorAll('mark').forEach(unwrap);st.textContent='';return}
+ if(b&&b.dataset.size){const cur=parseFloat(getComputedStyle(box).fontSize)||17;box.style.setProperty('--fs',Math.min(30,Math.max(14,cur+2*b.dataset.size))+'px');return}
+ if(b&&b.hasAttribute('data-edit')){const ed=p.querySelector('.hl-edit');ed.hidden=!ed.hidden;if(!ed.hidden){ed.querySelector('textarea').value=srcText(k);ed.querySelector('textarea').focus()}return}
+ if(b&&b.hasAttribute('data-save')){try{localStorage.setItem('ielts-tourism-src-'+k,p.querySelector('.hl-edit textarea').value)}catch(err){st.textContent='This browser could not save the text.'}renderText(p);p.querySelector('.hl-edit').hidden=true;return}
+ if(b&&b.hasAttribute('data-cancel')){p.querySelector('.hl-edit').hidden=true;return}
+ const m=e.target.closest('.hl-text mark');if(m&&p.dataset.pen==='x'){unwrap(m)}});
+function penUp(){const sel=window.getSelection();if(!sel||!sel.rangeCount||sel.isCollapsed)return;const r=sel.getRangeAt(0);const c=r.commonAncestorContainer;const box=(c.nodeType===1?c:c.parentElement).closest('.hl-text');if(!box)return;
+ const pen=box.closest('.hlp').dataset.pen;if(!pen||pen==='x')return;wrapRange(r,'hl-'+pen,box);sel.removeAllRanges()}
+document.addEventListener('mouseup',penUp);document.addEventListener('touchend',()=>setTimeout(penUp,30));
+
+/* ---------- answers locked until submitted ---------- */
+const LOCKS={'reading-tasks':{tx:['tx-sum'],sel:[],lt:true},'listening':{tx:['tx-lis'],sel:['ex-syn']}};
+const DONE=new Set();try{JSON.parse(localStorage.getItem('ielts-tourism-done')||'[]').forEach(x=>DONE.add(x))}catch(e){}
+function teacher(){return location.hash==='#teacher'}
+function isDone(p){return teacher()||DONE.has(p)}
+function markDone(p){DONE.add(p);try{localStorage.setItem('ielts-tourism-done',JSON.stringify([...DONE]))}catch(e){}applyLocks()}
+function applyLocks(){document.getElementById('tmode').hidden=!teacher();document.getElementById('impWrap').hidden=!teacher();
+ for(const p in LOCKS){const L=LOCKS[p],d=isDone(p);
+  document.querySelectorAll('.lockmsg[data-part="'+p+'"]').forEach(m=>m.hidden=d);
+  document.querySelectorAll('.scriptwrap[data-part="'+p+'"]').forEach(w=>w.classList.toggle('done',d));
+  document.querySelectorAll('.hlp[data-lock="'+p+'"] [data-ev],.hlp[data-lock="'+p+'"] [data-pa]').forEach(b=>{b.disabled=!d;b.title=d?'':'Submit your answers first'});
+  if(!d)continue;
+  L.tx.forEach(id=>{document.querySelectorAll('#'+id+' input').forEach(x=>x.readOnly=DONE.has(p));checkTx(id,false)});
+  L.sel.forEach(id=>{document.querySelectorAll('#'+id+' select').forEach(x=>x.disabled=DONE.has(p));checkSel(id,false)});
+  if(L.lt)revealLT();
+  if(DONE.has(p))document.querySelectorAll('.send[data-part="'+p+'"] .send-btn').forEach(b=>{b.disabled=true;b.textContent='Submitted ✓'})}}
+window.addEventListener('hashchange',applyLocks);
+applyLocks();
+
+/* ---------- texts: tourism-texts.txt beside the page, or imported by the teacher ---------- */
+const reRender=()=>document.querySelectorAll('.hlp').forEach(renderText);
+fetch('tourism-texts.txt',{cache:'no-cache'}).then(r=>r.ok?r.text():'').then(t=>{if(t){Object.assign(TXT,parseTexts(t));reRender()}}).catch(()=>{});
+document.getElementById('imp').addEventListener('change',e=>{const f=e.target.files&&e.target.files[0];if(!f)return;const st=document.getElementById('impSt');
+ f.text().then(t=>{const o=parseTexts(t);const ks=Object.keys(o);ks.forEach(k=>{try{localStorage.setItem('ielts-tourism-src-'+k,o[k])}catch(err){}TXT[k]=o[k]});reRender();
+  st.textContent=ks.length?'Imported '+ks.length+' texts (saved in this browser).':'No matching sections found in this file.'}).catch(()=>{st.textContent='Could not read the file.'});e.target.value=''});
+}
+</script>
+</body>
+</html>
